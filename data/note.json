@@ -1,71 +1,79 @@
 {
- "date": "2026-11-27",
+ "date": "2026-11-30",
  "sections": [
   {
    "section": "Rates",
-   "thesis": "The Fed is set to press ahead with another rate increase in December despite weeks of equity turmoil; core PCE inflation accelerated from 3.1 to 3.3 per cent in October.",
-   "url": "https://www.ft.com/content/3890f725-66dd-4613-8a60-d9e3ea38d25a",
+   "thesis": "Traders see a quarter-point Fed hike on December 9 as a near certainty, up from 89% odds a week ago.",
+   "url": "https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-on-ai-rally-hawkish-fed-bets-5054807",
    "sentences": [
     {
-     "text": "The Fed is set to press ahead with another rate increase in December despite weeks of equity turmoil; core PCE inflation accelerated from 3.1 to 3.3 per cent in October.",
-     "url": "https://www.ft.com/content/3890f725-66dd-4613-8a60-d9e3ea38d25a"
+     "text": "Traders see a quarter-point Fed hike on December 9 as a near certainty, up from 89% odds a week ago.",
+     "url": "https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-on-ai-rally-hawkish-fed-bets-5054807"
     },
     {
-     "text": "Futures implied a 99% chance of a 25 basis point hike, with the two-year Treasury yield up 3bp to 4.6705% and the ten-year up 4bp to 4.8918%.",
-     "url": "https://www.investing.com/news/economy-news/shares-find-footing-after-bruising-month-dollar-set-for-third-monthly-gain-5052811"
+     "text": "A rush into government bonds has pushed the 10-year Treasury yield down 0.4 percentage points from its October high to 4.94%.",
+     "url": "https://www.ft.com/content/b80e6259-dca8-4da3-962d-402106a3cd81"
+    },
+    {
+     "text": "Friday brings US payrolls.",
+     "url": "https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-on-ai-rally-hawkish-fed-bets-5054807"
     }
    ]
   },
   {
    "section": "FX",
-   "thesis": "The dollar headed for a third monthly gain on safe-haven demand and bets on Fed hikes, while the euro held flat at $1.0964 after news that Pablo Hern\u00e1ndez de Cos will become ECB president.",
-   "url": "https://www.investing.com/news/economy-news/shares-find-footing-after-bruising-month-dollar-set-for-third-monthly-gain-5052811",
+   "thesis": "The dollar edged towards a 20-month high on Monday, lifted by a renewed AI-linked stock rally and bets on tighter Fed policy.",
+   "url": "https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-on-ai-rally-hawkish-fed-bets-5054807",
    "sentences": [
     {
-     "text": "The dollar headed for a third monthly gain on safe-haven demand and bets on Fed hikes, while the euro held flat at $1.0964 after news that Pablo Hern\u00e1ndez de Cos will become ECB president.",
-     "url": "https://www.investing.com/news/economy-news/shares-find-footing-after-bruising-month-dollar-set-for-third-monthly-gain-5052811"
+     "text": "The dollar edged towards a 20-month high on Monday, lifted by a renewed AI-linked stock rally and bets on tighter Fed policy.",
+     "url": "https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-on-ai-rally-hawkish-fed-bets-5054807"
     },
     {
-     "text": "The yen softened after Tokyo core inflation of 2.9% missed the 3.0% forecast, with USD/JPY near 159.35 and Finance Minister Satsuki Katayama warning against \"one-sided, rapid\" moves.",
-     "url": "https://www.fxstreet.com/news/japanese-yen-softens-after-soft-tokyo-core-cpi-inflation-data-202611270027"
+     "text": "The dollar index rose to 104.08 and is on track for a gain of more than 2% this month.",
+     "url": "https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-on-ai-rally-hawkish-fed-bets-5054807"
+    },
+    {
+     "text": "The yen found support after Bank of Japan Governor Kazuo Ueda said the bank will keep raising rates, with the next meeting on December 17-18.",
+     "url": "https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-on-ai-rally-hawkish-fed-bets-5054807"
     }
    ]
   },
   {
    "section": "Equities",
-   "thesis": "Asian markets were mostly higher, tracking US stock futures as AI sentiment stabilized with US markets closed for Thanksgiving: E-mini Nasdaq futures rose 1.3%, the Kospi 1.65% and the Nikkei 0.7%.",
-   "url": "https://www.wsj.com/finance/asian-markets-mostly-higher-as-sentiment-stabilizes-8f998c4d",
+   "thesis": "US tech stocks rebounded on Friday, with the Nasdaq 100 up 2.6% in a shortened session, extending a month of volatile trading in the AI trade.",
+   "url": "https://www.ft.com/content/b80e6259-dca8-4da3-962d-402106a3cd81",
    "sentences": [
     {
-     "text": "Asian markets were mostly higher, tracking US stock futures as AI sentiment stabilized with US markets closed for Thanksgiving: E-mini Nasdaq futures rose 1.3%, the Kospi 1.65% and the Nikkei 0.7%.",
-     "url": "https://www.wsj.com/finance/asian-markets-mostly-higher-as-sentiment-stabilizes-8f998c4d"
+     "text": "US tech stocks rebounded on Friday, with the Nasdaq 100 up 2.6% in a shortened session, extending a month of volatile trading in the AI trade.",
+     "url": "https://www.ft.com/content/b80e6259-dca8-4da3-962d-402106a3cd81"
     },
     {
-     "text": "The gains came despite Nvidia pausing shipments to four Southeast Asian countries.",
-     "url": "https://www.wsj.com/finance/asian-markets-mostly-higher-as-sentiment-stabilizes-8f998c4d"
+     "text": "Even so, the index is down 5.8% in November, with higher borrowing costs and a political backlash eroding confidence in the AI trade.",
+     "url": "https://www.ft.com/content/b80e6259-dca8-4da3-962d-402106a3cd81"
     },
     {
-     "text": "Cloud providers there have 90 days to obtain licenses under the new US rules.",
-     "url": "https://www.zerohedge.com/ai/nvidia-halts-ai-chip-shipments-four-southwest-asian-countries"
+     "text": "South Korea's Kospi rose 3% early on Monday as the government moved towards a $15bn market stabilisation fund.",
+     "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a"
     }
    ]
   },
   {
    "section": "Commodities",
-   "thesis": "Oil headed for its first weekly gain in November as renewed attacks on Saudi energy infrastructure and shipping near Hormuz raised supply concerns, including a Houthi strike on the Jazan refinery.",
-   "url": "https://www.investing.com/news/commodities-news/oil-heads-for-first-weekly-gain-in-november-as-gulf-attacks-threaten-supply-recove-5052813",
+   "thesis": "Oil edged lower on Monday as recovering Middle East shipments and elevated Russian exports strengthened expectations of a supply surplus.",
+   "url": "https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-drop-since-june-as-gulf-exports-recover-surplus-looms-5054795",
    "sentences": [
     {
-     "text": "Oil headed for its first weekly gain in November as renewed attacks on Saudi energy infrastructure and shipping near Hormuz raised supply concerns, including a Houthi strike on the Jazan refinery.",
-     "url": "https://www.investing.com/news/commodities-news/oil-heads-for-first-weekly-gain-in-november-as-gulf-attacks-threaten-supply-recove-5052813"
+     "text": "Oil edged lower on Monday as recovering Middle East shipments and elevated Russian exports strengthened expectations of a supply surplus.",
+     "url": "https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-drop-since-june-as-gulf-exports-recover-surplus-looms-5054795"
     },
     {
-     "text": "Brent was on track for a weekly gain of around 4.5% but still down nearly 20% in November, with OPEC+ meeting November 29.",
-     "url": "https://www.investing.com/news/commodities-news/oil-heads-for-first-weekly-gain-in-november-as-gulf-attacks-threaten-supply-recove-5052813"
+     "text": "Brent fell 0.5% to $94.97 a barrel in Asian trading, on track for its first monthly decline since June.",
+     "url": "https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-drop-since-june-as-gulf-exports-recover-surplus-looms-5054795"
     },
     {
-     "text": "Gold rebounded 1.8% to $3,629.87 an ounce after its lowest close since September 2025.",
-     "url": "https://www.investing.com/news/commodities-news/gold-steadies-near-15month-low-as-fed-hike-bets-offset-techled-rally-5052805"
+     "text": "OPEC+ kept output targets unchanged on Sunday through the first quarter of 2027, but failed to agree key issues after Iraq held up a capacity assessment.",
+     "url": "https://www.fxstreet.com/news/opec-fails-to-make-progress-on-key-2027-decisions-as-iraq-pushback-complicates-negotiations-202611292343"
     }
    ]
   }
