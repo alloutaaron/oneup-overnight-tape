@@ -1,87 +1,71 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "sections": [
   {
    "section": "Rates",
-   "thesis": "Rates markets fully price a 25 basis point (bp) Federal Reserve hike in December and 72bp of cumulative tightening by June.",
-   "url": "https://www.fxstreet.com/news/10460-us-dollar-extends-rally-as-markets-price-in-further-fed-tightening-202611301658",
+   "thesis": "US borrowing costs rose to their highest level since mid-November as robust economic data boosted the chances of a Federal Reserve interest rate rise next week.",
+   "url": "https://www.ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc",
    "sentences": [
     {
-     "text": "Rates markets fully price a 25 basis point (bp) Federal Reserve hike in December and 72bp of cumulative tightening by June.",
-     "url": "https://www.fxstreet.com/news/10460-us-dollar-extends-rally-as-markets-price-in-further-fed-tightening-202611301658"
+     "text": "US borrowing costs rose to their highest level since mid-November as robust economic data boosted the chances of a Federal Reserve interest rate rise next week.",
+     "url": "https://www.ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc"
     },
     {
-     "text": "Deutsche Bank economists expect a December hike and two further 25bp increases in early 2027.",
-     "url": "https://www.fxstreet.com/news/federal-reserve-three-further-hikes-expected-deutsche-bank-202611301351"
+     "text": "The two-year Treasury yield jumped as much as 0.11 percentage points to 4.85% on Tuesday morning, and the 10-year leapt 0.13 percentage points to 5.06%.",
+     "url": "https://www.ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc"
     },
     {
-     "text": "The 2-year Treasury yield rose 2.6bp to 4.761% in Asian trading, after gaining 15bp in November.",
-     "url": "https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-ahead-of-us-labour-data-5057229"
+     "text": "Construction spending rose 1.7% in October against 0.7% predicted, and job openings rose more than expected to 7.739mn.",
+     "url": "https://www.ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc"
     },
     {
-     "text": "With Fed officials in their blackout period, Friday's payroll report is next.",
-     "url": "https://www.fxstreet.com/news/federal-reserve-three-further-hikes-expected-deutsche-bank-202611301351"
+     "text": "Official non-farm payrolls data is due at the end of this week.",
+     "url": "https://www.ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc"
     }
    ]
   },
   {
    "section": "FX",
-   "thesis": "The dollar held near a 20-month high after its strongest monthly gain since July 2025, buoyed by rising bets on tighter Fed policy.",
-   "url": "https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-ahead-of-us-labour-data-5057229",
+   "thesis": "The dollar rebounded to new cycle highs.",
+   "url": "https://www.zerohedge.com/markets/jensen-jolts-jerk-stocks-bond-yields-higher-crude-crypto-rip",
    "sentences": [
     {
-     "text": "The dollar held near a 20-month high after its strongest monthly gain since July 2025, buoyed by rising bets on tighter Fed policy.",
-     "url": "https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-ahead-of-us-labour-data-5057229"
-    },
-    {
-     "text": "The dollar index climbed 2.4% in November and hit 104.59 on Monday.",
-     "url": "https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-ahead-of-us-labour-data-5057229"
-    },
-    {
-     "text": "The yen fetched 159.56 per dollar ahead of next week's Bank of Japan meeting, where a rate rise is widely expected.",
-     "url": "https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-ahead-of-us-labour-data-5057229"
+     "text": "The dollar rebounded to new cycle highs.",
+     "url": "https://www.zerohedge.com/markets/jensen-jolts-jerk-stocks-bond-yields-higher-crude-crypto-rip"
     }
    ]
   },
   {
    "section": "Equities",
-   "thesis": "US stocks rose as the AI rebound continued after three straight monthly losses for the S&P 500.",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-30-2026/card/ai-rebound-continues-sending-stocks-higher-eHbwBeFWL22OVQCl9iGu",
+   "thesis": "Stocks rose on Tuesday, with the S&P 500 up 0.8% and the Nasdaq up 1.3%.",
+   "url": "https://www.wsj.com/finance/stocks/jensen-speaks-083137f4",
    "sentences": [
     {
-     "text": "US stocks rose as the AI rebound continued after three straight monthly losses for the S&P 500.",
-     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-30-2026/card/ai-rebound-continues-sending-stocks-higher-eHbwBeFWL22OVQCl9iGu"
+     "text": "Stocks rose on Tuesday, with the S&P 500 up 0.8% and the Nasdaq up 1.3%.",
+     "url": "https://www.wsj.com/finance/stocks/jensen-speaks-083137f4"
     },
     {
-     "text": "The Nasdaq 100 rose 1.3% and the S&P 500 gained 0.6% on Monday, though the Nasdaq 100 still finished November 4.6% lower.",
+     "text": "The Nasdaq 100 finished November 4.6% lower, 13.7% below its early October record.",
      "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a"
     },
     {
-     "text": "Anthropic leapt 15.9% to $106.45, and Micron gained 6.7%.",
-     "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a"
-    },
-    {
-     "text": "South Korea's Kospi rose 6.2% as the government moved to expand a market stabilisation fund.",
-     "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a"
+     "text": "BlackRock went overweight US equities for 2027, arguing the pullback and broader AI adoption had bolstered their appeal.",
+     "url": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda"
     }
    ]
   },
   {
    "section": "Commodities",
-   "thesis": "Copper futures dropped more than 15% in November, their worst month since September 2011, as traders unwound the AI trade.",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-30-2026/card/copper-prices-just-had-their-worst-month-in-15-years-CaK3z1k8oDc5ycimA5ll",
+   "thesis": "Crude surged as attacks re-escalated, while gold fell back to $3600 as the dollar rebounded.",
+   "url": "https://www.zerohedge.com/markets/jensen-jolts-jerk-stocks-bond-yields-higher-crude-crypto-rip",
    "sentences": [
     {
-     "text": "Copper futures dropped more than 15% in November, their worst month since September 2011, as traders unwound the AI trade.",
-     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-30-2026/card/copper-prices-just-had-their-worst-month-in-15-years-CaK3z1k8oDc5ycimA5ll"
+     "text": "Crude surged as attacks re-escalated, while gold fell back to $3600 as the dollar rebounded.",
+     "url": "https://www.zerohedge.com/markets/jensen-jolts-jerk-stocks-bond-yields-higher-crude-crypto-rip"
     },
     {
-     "text": "Oil prices rose after OPEC+ said it would defer key production discussions until next year, amid concerns about a supply surplus.",
-     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-30-2026/card/what-s-moving-markets-today--4oZRAwGZiqMVgGT2DYHz"
-    },
-    {
-     "text": "Iran's Revolutionary Guards said another tanker hit a mine in the Strait of Hormuz.",
-     "url": "https://www.zerohedge.com/geopolitical/more-hormuz-cat-and-mouse-us-strikes-irgc-mine-laying-vessel-amid-more-tanker"
+     "text": "European wholesale petrol prices fell as low as $775.75 a tonne last week, their lowest since March 4, as well-stocked refineries ran at full capacity.",
+     "url": "https://www.ft.com/content/4e71f1d6-d71d-4aeb-857b-d6c08861eec1"
     }
    ]
   }
