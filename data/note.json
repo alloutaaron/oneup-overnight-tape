@@ -1,79 +1,79 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "sections": [
   {
    "section": "Rates",
-   "thesis": "Treasuries ended Wednesday basically unchanged as the recent climb in bond yields stalled.",
-   "url": "https://www.zerohedge.com/markets/funds-were-better-sale-bullion-pops-bitcoin-drops-big-tech-bonds-chop-ahead-huang-hearing",
+   "thesis": "US 10-year yields held above 5.0% as a 25 basis point (bp) Fed rate rise next week looked locked in.",
+   "url": "https://www.fxstreet.com/news/euro-struggles-near-10800-april-2025-lows-as-usd-bulls-retain-control-ahead-of-us-nfp-202612040116",
    "sentences": [
     {
-     "text": "Treasuries ended Wednesday basically unchanged as the recent climb in bond yields stalled.",
-     "url": "https://www.zerohedge.com/markets/funds-were-better-sale-bullion-pops-bitcoin-drops-big-tech-bonds-chop-ahead-huang-hearing"
+     "text": "US 10-year yields held above 5.0% as a 25 basis point (bp) Fed rate rise next week looked locked in.",
+     "url": "https://www.fxstreet.com/news/euro-struggles-near-10800-april-2025-lows-as-usd-bulls-retain-control-ahead-of-us-nfp-202612040116"
     },
     {
-     "text": "The 10-year yield had reached as high as 5.09% as Tuesday's sell-off, after stronger than expected US labour data, carried on.",
-     "url": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410"
+     "text": "The ISM services index rose to 55.8 in November from 54.5.",
+     "url": "https://www.fxstreet.com/news/us-ism-services-pmi-rose-to-558-in-november-202612031505"
     },
     {
-     "text": "Traders fully price a 25 basis point (bp) Federal Reserve hike next week, with about a 9% chance of 50bp, ahead of Friday's jobs data.",
-     "url": "https://www.investing.com/news/economy-news/dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes-5062977"
+     "text": "French borrowing costs fell to their lowest since September after a polling surge for presidential hopeful David Lisnard.",
+     "url": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50"
     }
    ]
   },
   {
    "section": "FX",
-   "thesis": "The dollar swept to a 21-month high as US inflation and growth drove expectations of interest rate hikes.",
-   "url": "https://www.investing.com/news/economy-news/dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes-5062977",
+   "thesis": "The dollar stayed near a 21-month high on Fed rate-rise bets and Middle East tensions, while the euro touched its lowest since April 2025.",
+   "url": "https://www.fxstreet.com/news/euro-struggles-near-10800-april-2025-lows-as-usd-bulls-retain-control-ahead-of-us-nfp-202612040116",
    "sentences": [
     {
-     "text": "The dollar swept to a 21-month high as US inflation and growth drove expectations of interest rate hikes.",
-     "url": "https://www.investing.com/news/economy-news/dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes-5062977"
+     "text": "The dollar stayed near a 21-month high on Fed rate-rise bets and Middle East tensions, while the euro touched its lowest since April 2025.",
+     "url": "https://www.fxstreet.com/news/euro-struggles-near-10800-april-2025-lows-as-usd-bulls-retain-control-ahead-of-us-nfp-202612040116"
     },
     {
-     "text": "It reached $1.0832 against the euro, its strongest since April 2025, while sterling hit an almost 20-month low of $1.3005.",
-     "url": "https://www.investing.com/news/economy-news/dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes-5062977"
+     "text": "The yen gained on intervention fears, trading near 160.90 per dollar early Friday in Asia.",
+     "url": "https://www.fxstreet.com/news/japanese-yen-gains-ground-amid-intervention-risks-us-nfp-data-in-focus-202612040023"
     },
     {
-     "text": "The yen got a boost from a report that Japan's finance minister will meet US Treasury Secretary Scott Bessent online on Thursday, raising the prospect of intervention.",
-     "url": "https://www.investing.com/news/economy-news/dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes-5062977"
+     "text": "Japan and the US agreed to keep coordinating on markets, including currencies.",
+     "url": "https://www.fxstreet.com/news/japanese-yen-gains-ground-amid-intervention-risks-us-nfp-data-in-focus-202612040023"
     }
    ]
   },
   {
    "section": "Equities",
-   "thesis": "US tech stocks slipped as investors digested Nvidia chief Jensen Huang's admission that its chips had been smuggled into China.",
-   "url": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410",
+   "thesis": "An AI encryption scare put the Dow on course to end its winning run, while chip and cybersecurity rallies lifted the Nasdaq.",
+   "url": "https://www.fxstreet.com/news/dow-jones-industrial-average-snaps-win-streak-on-ai-encryption-scare-202612032156",
    "sentences": [
     {
-     "text": "US tech stocks slipped as investors digested Nvidia chief Jensen Huang's admission that its chips had been smuggled into China.",
-     "url": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410"
+     "text": "An AI encryption scare put the Dow on course to end its winning run, while chip and cybersecurity rallies lifted the Nasdaq.",
+     "url": "https://www.fxstreet.com/news/dow-jones-industrial-average-snaps-win-streak-on-ai-encryption-scare-202612032156"
     },
     {
-     "text": "The Nasdaq 100 closed 0.6% lower, the S&P 500 slipped less than 0.1% and Nvidia fell 3%.",
-     "url": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410"
+     "text": "The Nasdaq closed up 0.3% and the S&P 500 up 0.1%.",
+     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026"
     },
     {
-     "text": "The Dow bucked the trend with a 0.6% rise, its seventh straight gain.",
-     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026/card/dow-moves-toward-seventh-straight-gain-D0G8Wjqv0JxaWbcMjGiX"
+     "text": "Nvidia fell 0.8% as chief executive Jensen Huang testified to senators.",
+     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026"
     }
    ]
   },
   {
    "section": "Commodities",
-   "thesis": "Oil rose for a third day on Thursday as Iranian attacks on tankers in the Gulf raised supply concerns.",
-   "url": "https://www.investing.com/news/commodities-news/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries-5063084",
+   "thesis": "Gold rose to near $3,730 early Friday in Asia as weak jobs data, lower oil and a crypto sell-off supported it.",
+   "url": "https://www.fxstreet.com/news/gold-jumps-above-3-700-on-softer-fed-rate-outlook-us-nfp-data-looms-202612032320",
    "sentences": [
     {
-     "text": "Oil rose for a third day on Thursday as Iranian attacks on tankers in the Gulf raised supply concerns.",
-     "url": "https://www.investing.com/news/commodities-news/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries-5063084"
+     "text": "Gold rose to near $3,730 early Friday in Asia as weak jobs data, lower oil and a crypto sell-off supported it.",
+     "url": "https://www.fxstreet.com/news/gold-jumps-above-3-700-on-softer-fed-rate-outlook-us-nfp-data-looms-202612032320"
     },
     {
-     "text": "Brent was up 0.21% at $95.53 a barrel at 0205 GMT, even though crude flows through the Strait of Hormuz last month returned to more than 80% of pre-war levels.",
-     "url": "https://www.investing.com/news/commodities-news/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries-5063084"
+     "text": "Central banks added a net 40 tonnes in October.",
+     "url": "https://www.zerohedge.com/markets/buying-what-everyone-else-selling-central-banks-load-cheap-gold-goldman-pitches-10-1-upside"
     },
     {
-     "text": "Gold held modest gains after weaker US private-sector job growth eased some concerns about further Fed rate increases.",
-     "url": "https://www.investing.com/news/commodities-news/gold-holds-modest-gains-as-softer-us-jobs-data-temper-fed-tightening-concerns-5063087"
+     "text": "Oil was subdued after declining, as oversupply prospects overshadowed Middle East concerns, with Brent at $92.98.",
+     "url": "https://www.wsj.com/finance/commodities-futures/oil-muted-as-positive-supply-signs-vie-with-war-risks-b239bb97"
     }
    ]
   }
