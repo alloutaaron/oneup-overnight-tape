@@ -1,79 +1,75 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-07",
  "sections": [
   {
    "section": "Rates",
-   "thesis": "US 10-year yields held above 5.0% as a 25 basis point (bp) Fed rate rise next week looked locked in.",
-   "url": "https://www.fxstreet.com/news/euro-struggles-near-10800-april-2025-lows-as-usd-bulls-retain-control-ahead-of-us-nfp-202612040116",
+   "thesis": "The Federal Reserve is seen as almost certain to raise rates by 0.25 percentage points next week, with investors watching for signs of another move in January.",
+   "url": "https://www.ft.com/content/f5c76d49-0f4e-43fa-95c0-b2f60ec00ebd",
    "sentences": [
     {
-     "text": "US 10-year yields held above 5.0% as a 25 basis point (bp) Fed rate rise next week looked locked in.",
-     "url": "https://www.fxstreet.com/news/euro-struggles-near-10800-april-2025-lows-as-usd-bulls-retain-control-ahead-of-us-nfp-202612040116"
+     "text": "The Federal Reserve is seen as almost certain to raise rates by 0.25 percentage points next week, with investors watching for signs of another move in January.",
+     "url": "https://www.ft.com/content/f5c76d49-0f4e-43fa-95c0-b2f60ec00ebd"
     },
     {
-     "text": "The ISM services index rose to 55.8 in November from 54.5.",
-     "url": "https://www.fxstreet.com/news/us-ism-services-pmi-rose-to-558-in-november-202612031505"
+     "text": "Treasuries rallied after payrolls showed the US economy shed 6,000 jobs in November, pushing the two-year yield 0.06 percentage points lower to 4.8 per cent.",
+     "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f"
     },
     {
-     "text": "French borrowing costs fell to their lowest since September after a polling surge for presidential hopeful David Lisnard.",
-     "url": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50"
+     "text": "Japan's central bank has told the government it plans to raise its rate to 1.5% next week, Kyodo News reported.",
+     "url": "https://www.fxstreet.com/news/boj-tells-japan-government-it-plans-to-raise-rate-to-15-next-week-kyodo-news-202612062357"
     }
    ]
   },
   {
    "section": "FX",
-   "thesis": "The dollar stayed near a 21-month high on Fed rate-rise bets and Middle East tensions, while the euro touched its lowest since April 2025.",
-   "url": "https://www.fxstreet.com/news/euro-struggles-near-10800-april-2025-lows-as-usd-bulls-retain-control-ahead-of-us-nfp-202612040116",
+   "thesis": "The dollar has staged a powerful rally, rising nearly 10 per cent against a basket of its peers, which traders attribute to the AI boom and a reversal in US interest rate expectations.",
+   "url": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094",
    "sentences": [
     {
-     "text": "The dollar stayed near a 21-month high on Fed rate-rise bets and Middle East tensions, while the euro touched its lowest since April 2025.",
-     "url": "https://www.fxstreet.com/news/euro-struggles-near-10800-april-2025-lows-as-usd-bulls-retain-control-ahead-of-us-nfp-202612040116"
+     "text": "The dollar has staged a powerful rally, rising nearly 10 per cent against a basket of its peers, which traders attribute to the AI boom and a reversal in US interest rate expectations.",
+     "url": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094"
     },
     {
-     "text": "The yen gained on intervention fears, trading near 160.90 per dollar early Friday in Asia.",
-     "url": "https://www.fxstreet.com/news/japanese-yen-gains-ground-amid-intervention-risks-us-nfp-data-in-focus-202612040023"
-    },
-    {
-     "text": "Japan and the US agreed to keep coordinating on markets, including currencies.",
-     "url": "https://www.fxstreet.com/news/japanese-yen-gains-ground-amid-intervention-risks-us-nfp-data-in-focus-202612040023"
+     "text": "The yen's brief dip past \u00a5161 per dollar put it back on intervention watch, with intervention seen as fairly likely if it pushes towards \u00a5162.",
+     "url": "https://www.ft.com/content/f5c76d49-0f4e-43fa-95c0-b2f60ec00ebd"
     }
    ]
   },
   {
    "section": "Equities",
-   "thesis": "An AI encryption scare put the Dow on course to end its winning run, while chip and cybersecurity rallies lifted the Nasdaq.",
-   "url": "https://www.fxstreet.com/news/dow-jones-industrial-average-snaps-win-streak-on-ai-encryption-scare-202612032156",
+   "thesis": "Nvidia led a Wall Street sell-off on Friday, with the Nasdaq 100 closing 2.6 per cent lower and the S&P 500 down 1.5 per cent.",
+   "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f",
    "sentences": [
     {
-     "text": "An AI encryption scare put the Dow on course to end its winning run, while chip and cybersecurity rallies lifted the Nasdaq.",
-     "url": "https://www.fxstreet.com/news/dow-jones-industrial-average-snaps-win-streak-on-ai-encryption-scare-202612032156"
+     "text": "Nvidia led a Wall Street sell-off on Friday, with the Nasdaq 100 closing 2.6 per cent lower and the S&P 500 down 1.5 per cent.",
+     "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f"
     },
     {
-     "text": "The Nasdaq closed up 0.3% and the S&P 500 up 0.1%.",
-     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026"
+     "text": "Investors said the drop was prompted by reports that OpenAI was falling behind its internal revenue targets.",
+     "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f"
     },
     {
-     "text": "Nvidia fell 0.8% as chief executive Jensen Huang testified to senators.",
-     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026"
+     "text": "Nvidia shares fell 7.8%, the worst performance on the Dow, after its chief executive's Senate committee hearing on Thursday.",
+     "url": "https://www.wsj.com/finance/stocks/openai-misses-targets-4a605458"
+    },
+    {
+     "text": "Broadcom and Costco report earnings next week.",
+     "url": "https://www.wsj.com/finance/stocks/openai-misses-targets-4a605458"
     }
    ]
   },
   {
    "section": "Commodities",
-   "thesis": "Gold rose to near $3,730 early Friday in Asia as weak jobs data, lower oil and a crypto sell-off supported it.",
-   "url": "https://www.fxstreet.com/news/gold-jumps-above-3-700-on-softer-fed-rate-outlook-us-nfp-data-looms-202612032320",
+   "thesis": "US crude fell as rising inventories outweighed Strait of Hormuz risks, with WTI at $82.56 on Friday, poised to finish the week virtually unchanged.",
+   "url": "https://www.fxstreet.com/news/wti-oil-sinks-as-inventory-build-drowns-out-strait-of-hormuz-risks-202612041908",
    "sentences": [
     {
-     "text": "Gold rose to near $3,730 early Friday in Asia as weak jobs data, lower oil and a crypto sell-off supported it.",
-     "url": "https://www.fxstreet.com/news/gold-jumps-above-3-700-on-softer-fed-rate-outlook-us-nfp-data-looms-202612032320"
+     "text": "US crude fell as rising inventories outweighed Strait of Hormuz risks, with WTI at $82.56 on Friday, poised to finish the week virtually unchanged.",
+     "url": "https://www.fxstreet.com/news/wti-oil-sinks-as-inventory-build-drowns-out-strait-of-hormuz-risks-202612041908"
     },
     {
-     "text": "Central banks added a net 40 tonnes in October.",
-     "url": "https://www.zerohedge.com/markets/buying-what-everyone-else-selling-central-banks-load-cheap-gold-goldman-pitches-10-1-upside"
-    },
-    {
-     "text": "Oil was subdued after declining, as oversupply prospects overshadowed Middle East concerns, with Brent at $92.98.",
-     "url": "https://www.wsj.com/finance/commodities-futures/oil-muted-as-positive-supply-signs-vie-with-war-risks-b239bb97"
+     "text": "Gold recovered from $3,630 to $3,753 on Friday after the payrolls report, as expectations of a Fed hike were unchanged.",
+     "url": "https://www.fxstreet.com/news/gold-rallies-as-us-payrolls-shrink-fed-hawkish-bets-unchanged-202612041727"
     }
    ]
   }
