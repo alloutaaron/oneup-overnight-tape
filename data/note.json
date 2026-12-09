@@ -1,75 +1,83 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-09",
  "sections": [
   {
    "section": "Rates",
-   "thesis": "The Federal Reserve is seen as almost certain to raise rates by 0.25 percentage points next week, with investors watching for signs of another move in January.",
-   "url": "https://www.ft.com/content/f5c76d49-0f4e-43fa-95c0-b2f60ec00ebd",
+   "thesis": "Demand for $39BN of 10-year Treasuries was solid ahead of the Fed decision, with the sale stopping through the when-issued yield of 4.986% by 0.9bp.",
+   "url": "https://www.zerohedge.com/markets/strong-10y-auction-stops-through-dealers-drop-second-lowest-record",
    "sentences": [
     {
-     "text": "The Federal Reserve is seen as almost certain to raise rates by 0.25 percentage points next week, with investors watching for signs of another move in January.",
-     "url": "https://www.ft.com/content/f5c76d49-0f4e-43fa-95c0-b2f60ec00ebd"
+     "text": "Demand for $39BN of 10-year Treasuries was solid ahead of the Fed decision, with the sale stopping through the when-issued yield of 4.986% by 0.9bp.",
+     "url": "https://www.zerohedge.com/markets/strong-10y-auction-stops-through-dealers-drop-second-lowest-record"
     },
     {
-     "text": "Treasuries rallied after payrolls showed the US economy shed 6,000 jobs in November, pushing the two-year yield 0.06 percentage points lower to 4.8 per cent.",
-     "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f"
+     "text": "The bid-to-cover rose to 2.643 from 2.468 in November, and dealers took 4.00%, the second lowest on record.",
+     "url": "https://www.zerohedge.com/markets/strong-10y-auction-stops-through-dealers-drop-second-lowest-record"
     },
     {
-     "text": "Japan's central bank has told the government it plans to raise its rate to 1.5% next week, Kyodo News reported.",
-     "url": "https://www.fxstreet.com/news/boj-tells-japan-government-it-plans-to-raise-rate-to-15-next-week-kyodo-news-202612062357"
+     "text": "Markets have all but fully priced a 25-basis-point hike, with a small chance of 50bp, and November inflation data follow on Thursday.",
+     "url": "https://www.investing.com/news/economy-news/dollar-near-21month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike-5075190"
     }
    ]
   },
   {
    "section": "FX",
-   "thesis": "The dollar has staged a powerful rally, rising nearly 10 per cent against a basket of its peers, which traders attribute to the AI boom and a reversal in US interest rate expectations.",
-   "url": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094",
+   "thesis": "The dollar held near a 21-month high as markets awaited the Fed, whose new dot plot is seen as the main swing factor.",
+   "url": "https://www.investing.com/news/economy-news/dollar-near-21month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike-5075190",
    "sentences": [
     {
-     "text": "The dollar has staged a powerful rally, rising nearly 10 per cent against a basket of its peers, which traders attribute to the AI boom and a reversal in US interest rate expectations.",
-     "url": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094"
+     "text": "The dollar held near a 21-month high as markets awaited the Fed, whose new dot plot is seen as the main swing factor.",
+     "url": "https://www.investing.com/news/economy-news/dollar-near-21month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike-5075190"
     },
     {
-     "text": "The yen's brief dip past \u00a5161 per dollar put it back on intervention watch, with intervention seen as fairly likely if it pushes towards \u00a5162.",
-     "url": "https://www.ft.com/content/f5c76d49-0f4e-43fa-95c0-b2f60ec00ebd"
+     "text": "The dollar index was at 104.77 after reaching 105.31 last Friday, its highest since March 2025.",
+     "url": "https://www.investing.com/news/economy-news/dollar-near-21month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike-5075190"
+    },
+    {
+     "text": "OCBC's Sim Moh Siong said upside looks limited with substantial Fed tightening already priced in.",
+     "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4"
+    },
+    {
+     "text": "The New Zealand dollar rose 0.5% to 0.5445 after the RBNZ raised rates by 25bp to 3%.",
+     "url": "https://www.investing.com/news/economy-news/dollar-near-21month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike-5075190"
     }
    ]
   },
   {
    "section": "Equities",
-   "thesis": "Nvidia led a Wall Street sell-off on Friday, with the Nasdaq 100 closing 2.6 per cent lower and the S&P 500 down 1.5 per cent.",
-   "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f",
+   "thesis": "A rebound in US stocks fizzled as Nvidia fell 1% amid uncertainty over the outlook for AI stocks.",
+   "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be",
    "sentences": [
     {
-     "text": "Nvidia led a Wall Street sell-off on Friday, with the Nasdaq 100 closing 2.6 per cent lower and the S&P 500 down 1.5 per cent.",
-     "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f"
+     "text": "A rebound in US stocks fizzled as Nvidia fell 1% amid uncertainty over the outlook for AI stocks.",
+     "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be"
     },
     {
-     "text": "Investors said the drop was prompted by reports that OpenAI was falling behind its internal revenue targets.",
-     "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f"
+     "text": "The Nasdaq 100 was up 0.3% in New York and the S&P 500 flat, while Tesla dropped another 3.5% after SpaceX merger talks collapsed.",
+     "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be"
     },
     {
-     "text": "Nvidia shares fell 7.8%, the worst performance on the Dow, after its chief executive's Senate committee hearing on Thursday.",
-     "url": "https://www.wsj.com/finance/stocks/openai-misses-targets-4a605458"
-    },
-    {
-     "text": "Broadcom and Costco report earnings next week.",
-     "url": "https://www.wsj.com/finance/stocks/openai-misses-targets-4a605458"
+     "text": "Nvidia has until Wednesday to file its delayed quarterly report.",
+     "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be"
     }
    ]
   },
   {
    "section": "Commodities",
-   "thesis": "US crude fell as rising inventories outweighed Strait of Hormuz risks, with WTI at $82.56 on Friday, poised to finish the week virtually unchanged.",
-   "url": "https://www.fxstreet.com/news/wti-oil-sinks-as-inventory-build-drowns-out-strait-of-hormuz-risks-202612041908",
+   "thesis": "Oil edged lower in Asia as data showed US crude and fuel stocks rose, with Brent down 22 cents at $90.53.",
+   "url": "https://www.investing.com/news/commodities-news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-5075188",
    "sentences": [
     {
-     "text": "US crude fell as rising inventories outweighed Strait of Hormuz risks, with WTI at $82.56 on Friday, poised to finish the week virtually unchanged.",
-     "url": "https://www.fxstreet.com/news/wti-oil-sinks-as-inventory-build-drowns-out-strait-of-hormuz-risks-202612041908"
+     "text": "Oil edged lower in Asia as data showed US crude and fuel stocks rose, with Brent down 22 cents at $90.53.",
+     "url": "https://www.investing.com/news/commodities-news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-5075188"
     },
     {
-     "text": "Gold recovered from $3,630 to $3,753 on Friday after the payrolls report, as expectations of a Fed hike were unchanged.",
-     "url": "https://www.fxstreet.com/news/gold-rallies-as-us-payrolls-shrink-fed-hawkish-bets-unchanged-202612041727"
+     "text": "Crude inventories rose by 2.23 million barrels, industry data showed.",
+     "url": "https://www.investing.com/news/commodities-news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-5075188"
+    },
+    {
+     "text": "The EIA cut its US retail diesel forecast by 7% to $4.66 a gallon and expects Brent to average $85 in 2027.",
+     "url": "https://www.ft.com/content/f060f5eb-465c-4a1e-b752-f9dde645e8d2"
     }
    ]
   }
