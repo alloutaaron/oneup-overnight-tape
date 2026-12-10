@@ -1,83 +1,79 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "sections": [
   {
    "section": "Rates",
-   "thesis": "Demand for $39BN of 10-year Treasuries was solid ahead of the Fed decision, with the sale stopping through the when-issued yield of 4.986% by 0.9bp.",
-   "url": "https://www.zerohedge.com/markets/strong-10y-auction-stops-through-dealers-drop-second-lowest-record",
+   "thesis": "The Federal Reserve raised interest rates and signaled more increases to come.",
+   "url": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b",
    "sentences": [
     {
-     "text": "Demand for $39BN of 10-year Treasuries was solid ahead of the Fed decision, with the sale stopping through the when-issued yield of 4.986% by 0.9bp.",
-     "url": "https://www.zerohedge.com/markets/strong-10y-auction-stops-through-dealers-drop-second-lowest-record"
+     "text": "The Federal Reserve raised interest rates and signaled more increases to come.",
+     "url": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b"
     },
     {
-     "text": "The bid-to-cover rose to 2.643 from 2.468 in November, and dealers took 4.00%, the second lowest on record.",
-     "url": "https://www.zerohedge.com/markets/strong-10y-auction-stops-through-dealers-drop-second-lowest-record"
+     "text": "Officials voted 12-0 to lift the benchmark rate 25 basis points to a 4-4.25% range, and the median projection shows 50 bp of increases in 2027.",
+     "url": "https://www.zerohedge.com/markets/fomc-43"
     },
     {
-     "text": "Markets have all but fully priced a 25-basis-point hike, with a small chance of 50bp, and November inflation data follow on Thursday.",
-     "url": "https://www.investing.com/news/economy-news/dollar-near-21month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike-5075190"
+     "text": "Treasury yields slipped, with the 10-year below 5% in late afternoon trading.",
+     "url": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b"
+    },
+    {
+     "text": "Traders now see a 74% chance of a hike next month, and the monthly consumer-price report is due Thursday.",
+     "url": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b"
     }
    ]
   },
   {
    "section": "FX",
-   "thesis": "The dollar held near a 21-month high as markets awaited the Fed, whose new dot plot is seen as the main swing factor.",
-   "url": "https://www.investing.com/news/economy-news/dollar-near-21month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike-5075190",
+   "thesis": "The dollar rose 0.4% against the euro and 0.5% against the yen after the Fed's quarter-point hike.",
+   "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4",
    "sentences": [
     {
-     "text": "The dollar held near a 21-month high as markets awaited the Fed, whose new dot plot is seen as the main swing factor.",
-     "url": "https://www.investing.com/news/economy-news/dollar-near-21month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike-5075190"
-    },
-    {
-     "text": "The dollar index was at 104.77 after reaching 105.31 last Friday, its highest since March 2025.",
-     "url": "https://www.investing.com/news/economy-news/dollar-near-21month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike-5075190"
-    },
-    {
-     "text": "OCBC's Sim Moh Siong said upside looks limited with substantial Fed tightening already priced in.",
+     "text": "The dollar rose 0.4% against the euro and 0.5% against the yen after the Fed's quarter-point hike.",
      "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4"
     },
     {
-     "text": "The New Zealand dollar rose 0.5% to 0.5445 after the RBNZ raised rates by 25bp to 3%.",
-     "url": "https://www.investing.com/news/economy-news/dollar-near-21month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike-5075190"
+     "text": "The yen gained in Asian hours, with USD/JPY around 161.10, after a Reuters poll showed all 70 economists expect the Bank of Japan to raise rates 25 bp to 1.5% at its December 17\u201318 meeting.",
+     "url": "https://www.fxstreet.com/news/japanese-yen-gains-as-reuters-poll-indicates-december-boj-rate-hike-further-tightening-202612100103"
     }
    ]
   },
   {
    "section": "Equities",
-   "thesis": "A rebound in US stocks fizzled as Nvidia fell 1% amid uncertainty over the outlook for AI stocks.",
-   "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be",
+   "thesis": "Stocks fell at first, then rebounded to finish little changed, as Fed Chair Kevin Warsh showed little concern about the recent tech selloff.",
+   "url": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b",
    "sentences": [
     {
-     "text": "A rebound in US stocks fizzled as Nvidia fell 1% amid uncertainty over the outlook for AI stocks.",
-     "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be"
+     "text": "Stocks fell at first, then rebounded to finish little changed, as Fed Chair Kevin Warsh showed little concern about the recent tech selloff.",
+     "url": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b"
     },
     {
-     "text": "The Nasdaq 100 was up 0.3% in New York and the S&P 500 flat, while Tesla dropped another 3.5% after SpaceX merger talks collapsed.",
-     "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be"
+     "text": "The S&P 500 finished up less than 0.1% after being down more than 1% just after the press conference.",
+     "url": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b"
     },
     {
-     "text": "Nvidia has until Wednesday to file its delayed quarterly report.",
-     "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be"
+     "text": "Nvidia filed its delayed quarterly report, disclosing a grand jury subpoena over Megaspeed and possibly material export-control fines; its shares rose about 2% after hours.",
+     "url": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c"
     }
    ]
   },
   {
    "section": "Commodities",
-   "thesis": "Oil edged lower in Asia as data showed US crude and fuel stocks rose, with Brent down 22 cents at $90.53.",
-   "url": "https://www.investing.com/news/commodities-news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-5075188",
+   "thesis": "Gold rose to around $3,825, snapping a two-day losing streak after neutral remarks from Warsh.",
+   "url": "https://www.fxstreet.com/news/gold-rebounds-above-3-800-despite-fed-rate-hike-us-cpi-inflation-data-in-focus-202612092322",
    "sentences": [
     {
-     "text": "Oil edged lower in Asia as data showed US crude and fuel stocks rose, with Brent down 22 cents at $90.53.",
-     "url": "https://www.investing.com/news/commodities-news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-5075188"
+     "text": "Gold rose to around $3,825, snapping a two-day losing streak after neutral remarks from Warsh.",
+     "url": "https://www.fxstreet.com/news/gold-rebounds-above-3-800-despite-fed-rate-hike-us-cpi-inflation-data-in-focus-202612092322"
     },
     {
-     "text": "Crude inventories rose by 2.23 million barrels, industry data showed.",
-     "url": "https://www.investing.com/news/commodities-news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-5075188"
+     "text": "Economists expect Thursday's November CPI to show headline inflation of 3.7% and core of 2.9%.",
+     "url": "https://www.fxstreet.com/news/gold-rebounds-above-3-800-despite-fed-rate-hike-us-cpi-inflation-data-in-focus-202612092322"
     },
     {
-     "text": "The EIA cut its US retail diesel forecast by 7% to $4.66 a gallon and expects Brent to average $85 in 2027.",
-     "url": "https://www.ft.com/content/f060f5eb-465c-4a1e-b752-f9dde645e8d2"
+     "text": "US officials urged traders and shipowners to send more oil tankers through the Strait of Hormuz, where Iran has attacked more than 130 vessels this year.",
+     "url": "https://www.ft.com/content/bee86882-cb78-49b4-8955-45af0e9ea78f"
     }
    ]
   }
