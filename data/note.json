@@ -1,79 +1,79 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "sections": [
   {
    "section": "Rates",
-   "thesis": "The Federal Reserve raised interest rates and signaled more increases to come.",
-   "url": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b",
+   "thesis": "Thursday's inflation report reinforced bets that the Fed will keep raising rates, with some investors fearing it may overdo it.",
+   "url": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31",
    "sentences": [
     {
-     "text": "The Federal Reserve raised interest rates and signaled more increases to come.",
-     "url": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b"
+     "text": "Thursday's inflation report reinforced bets that the Fed will keep raising rates, with some investors fearing it may overdo it.",
+     "url": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31"
     },
     {
-     "text": "Officials voted 12-0 to lift the benchmark rate 25 basis points to a 4-4.25% range, and the median projection shows 50 bp of increases in 2027.",
-     "url": "https://www.zerohedge.com/markets/fomc-43"
+     "text": "The Fed raised its target range by 0.25 percentage points to 4-4.25 per cent, and 17 of 18 officials forecast two or three further rises in 2027.",
+     "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3"
     },
     {
-     "text": "Treasury yields slipped, with the 10-year below 5% in late afternoon trading.",
-     "url": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b"
+     "text": "November consumer prices held at 3.7% a year earlier while core inflation rose to 2.9% from 2.6%.",
+     "url": "https://www.fxstreet.com/news/gold-weakens-below-3-650-as-usd-sits-near-21-month-top-on-fed-hike-bets-and-iran-risks-202612110441"
     },
     {
-     "text": "Traders now see a 74% chance of a hike next month, and the monthly consumer-price report is due Thursday.",
-     "url": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b"
+     "text": "Futures show a roughly 75% chance of another hike in January.",
+     "url": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31"
     }
    ]
   },
   {
    "section": "FX",
-   "thesis": "The dollar rose 0.4% against the euro and 0.5% against the yen after the Fed's quarter-point hike.",
-   "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4",
+   "thesis": "The dollar hit its strongest level since March 2025, jumping 1 per cent against a basket of peers after inflation data.",
+   "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3",
    "sentences": [
     {
-     "text": "The dollar rose 0.4% against the euro and 0.5% against the yen after the Fed's quarter-point hike.",
-     "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4"
+     "text": "The dollar hit its strongest level since March 2025, jumping 1 per cent against a basket of peers after inflation data.",
+     "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3"
     },
     {
-     "text": "The yen gained in Asian hours, with USD/JPY around 161.10, after a Reuters poll showed all 70 economists expect the Bank of Japan to raise rates 25 bp to 1.5% at its December 17\u201318 meeting.",
-     "url": "https://www.fxstreet.com/news/japanese-yen-gains-as-reuters-poll-indicates-december-boj-rate-hike-further-tightening-202612100103"
+     "text": "Investors flocked to havens such as the dollar as the stock selloff deepened.",
+     "url": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31"
     }
    ]
   },
   {
    "section": "Equities",
-   "thesis": "Stocks fell at first, then rebounded to finish little changed, as Fed Chair Kevin Warsh showed little concern about the recent tech selloff.",
-   "url": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b",
+   "thesis": "US stocks fell on worries that Fed rate hikes could end the four-year bull market.",
+   "url": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31",
    "sentences": [
     {
-     "text": "Stocks fell at first, then rebounded to finish little changed, as Fed Chair Kevin Warsh showed little concern about the recent tech selloff.",
-     "url": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b"
+     "text": "US stocks fell on worries that Fed rate hikes could end the four-year bull market.",
+     "url": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31"
     },
     {
-     "text": "The S&P 500 finished up less than 0.1% after being down more than 1% just after the press conference.",
-     "url": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b"
+     "text": "The S&P 500 dropped 2.9% and the Nasdaq 3%, all 11 sectors ended lower and the Cboe Volatility Index surged 27%.",
+     "url": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31"
     },
     {
-     "text": "Nvidia filed its delayed quarterly report, disclosing a grand jury subpoena over Megaspeed and possibly material export-control fines; its shares rose about 2% after hours.",
-     "url": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c"
+     "text": "Nvidia fell 5.5% after its delayed quarterly report, and the Nikkei 225 and Kospi both fell more than 3 per cent.",
+     "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3"
+    },
+    {
+     "text": "Goldman said Nscale's pause may be the first sign of Nvidia-backed project financing stalling, with scope for another 8\u201310% cut in AI valuation multiples if it spreads.",
+     "url": "https://www.zerohedge.com/markets/goldman-catches-nscale-may-be-first-crack-bank-nvidia-and-another-8-10-ai-derating-could"
     }
    ]
   },
   {
    "section": "Commodities",
-   "thesis": "Gold rose to around $3,825, snapping a two-day losing streak after neutral remarks from Warsh.",
-   "url": "https://www.fxstreet.com/news/gold-rebounds-above-3-800-despite-fed-rate-hike-us-cpi-inflation-data-in-focus-202612092322",
+   "thesis": "Gold slid below $3,650 as sticky US inflation reinforced the Fed's hawkish outlook and the dollar held near a 21-month high.",
+   "url": "https://www.fxstreet.com/news/gold-weakens-below-3-650-as-usd-sits-near-21-month-top-on-fed-hike-bets-and-iran-risks-202612110441",
    "sentences": [
     {
-     "text": "Gold rose to around $3,825, snapping a two-day losing streak after neutral remarks from Warsh.",
-     "url": "https://www.fxstreet.com/news/gold-rebounds-above-3-800-despite-fed-rate-hike-us-cpi-inflation-data-in-focus-202612092322"
+     "text": "Gold slid below $3,650 as sticky US inflation reinforced the Fed's hawkish outlook and the dollar held near a 21-month high.",
+     "url": "https://www.fxstreet.com/news/gold-weakens-below-3-650-as-usd-sits-near-21-month-top-on-fed-hike-bets-and-iran-risks-202612110441"
     },
     {
-     "text": "Economists expect Thursday's November CPI to show headline inflation of 3.7% and core of 2.9%.",
-     "url": "https://www.fxstreet.com/news/gold-rebounds-above-3-800-despite-fed-rate-hike-us-cpi-inflation-data-in-focus-202612092322"
-    },
-    {
-     "text": "US officials urged traders and shipowners to send more oil tankers through the Strait of Hormuz, where Iran has attacked more than 130 vessels this year.",
-     "url": "https://www.ft.com/content/bee86882-cb78-49b4-8955-45af0e9ea78f"
+     "text": "WTI crude fell to a two-and-a-half-week low around $80.25 as an IEA surplus forecast and larger-than-expected US stockpile builds outweighed Middle East tensions.",
+     "url": "https://www.fxstreet.com/news/wti-drops-to-over-two-week-low-below-8050-as-ample-supply-concerns-offset-mideast-risks-202612110200"
     }
    ]
   }
