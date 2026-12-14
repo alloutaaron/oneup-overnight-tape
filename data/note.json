@@ -1,79 +1,75 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-14",
  "sections": [
   {
    "section": "Rates",
-   "thesis": "Thursday's inflation report reinforced bets that the Fed will keep raising rates, with some investors fearing it may overdo it.",
-   "url": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31",
+   "thesis": "Federal Reserve officials pressed for more rate hikes after last week's increase to 4%-4.25%, warning inflation may be getting worse.",
+   "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
    "sentences": [
     {
-     "text": "Thursday's inflation report reinforced bets that the Fed will keep raising rates, with some investors fearing it may overdo it.",
-     "url": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31"
+     "text": "Federal Reserve officials pressed for more rate hikes after last week's increase to 4%-4.25%, warning inflation may be getting worse.",
+     "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
     },
     {
-     "text": "The Fed raised its target range by 0.25 percentage points to 4-4.25 per cent, and 17 of 18 officials forecast two or three further rises in 2027.",
-     "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3"
+     "text": "Chicago Fed President Austan Goolsbee said \"at best inflation progress has stalled out\"; Governor Christopher Waller said rates had to be hiked two to three more times in 2027.",
+     "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
     },
     {
-     "text": "November consumer prices held at 3.7% a year earlier while core inflation rose to 2.9% from 2.6%.",
-     "url": "https://www.fxstreet.com/news/gold-weakens-below-3-650-as-usd-sits-near-21-month-top-on-fed-hike-bets-and-iran-risks-202612110441"
-    },
-    {
-     "text": "Futures show a roughly 75% chance of another hike in January.",
-     "url": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31"
+     "text": "Markets price a 73.5% probability of a hike at the Jan. 26-27 meeting.",
+     "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
     }
    ]
   },
   {
    "section": "FX",
-   "thesis": "The dollar hit its strongest level since March 2025, jumping 1 per cent against a basket of peers after inflation data.",
-   "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3",
+   "thesis": "The dollar held near a 21-month high after a seventh straight weekly gain, ahead of European, UK and Japanese central bank decisions this week.",
+   "url": "https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174",
    "sentences": [
     {
-     "text": "The dollar hit its strongest level since March 2025, jumping 1 per cent against a basket of peers after inflation data.",
-     "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3"
+     "text": "The dollar held near a 21-month high after a seventh straight weekly gain, ahead of European, UK and Japanese central bank decisions this week.",
+     "url": "https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174"
     },
     {
-     "text": "Investors flocked to havens such as the dollar as the stock selloff deepened.",
-     "url": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31"
+     "text": "The yen has weakened back to about \u00a5161 as rising US rate expectations lift the dollar.",
+     "url": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada"
+    },
+    {
+     "text": "Japan's Tankan index of big manufacturers rose to +27 from +24, ahead of a Bank of Japan meeting ending Friday that is expected to raise rates to 1.5%.",
+     "url": "https://www.investing.com/news/economy-news/japan-business-mood-improves-boj-tankan-shows-5084156"
     }
    ]
   },
   {
    "section": "Equities",
-   "thesis": "US stocks fell on worries that Fed rate hikes could end the four-year bull market.",
-   "url": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31",
+   "thesis": "US stocks recovered on Friday as falling oil prices eased fears over inflation and higher rates, with the Nasdaq 100 up 1.3 per cent after a 3.3 per cent drop on Thursday.",
+   "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf",
    "sentences": [
     {
-     "text": "US stocks fell on worries that Fed rate hikes could end the four-year bull market.",
-     "url": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31"
+     "text": "US stocks recovered on Friday as falling oil prices eased fears over inflation and higher rates, with the Nasdaq 100 up 1.3 per cent after a 3.3 per cent drop on Thursday.",
+     "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf"
     },
     {
-     "text": "The S&P 500 dropped 2.9% and the Nasdaq 3%, all 11 sectors ended lower and the Cboe Volatility Index surged 27%.",
-     "url": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31"
-    },
-    {
-     "text": "Nvidia fell 5.5% after its delayed quarterly report, and the Nikkei 225 and Kospi both fell more than 3 per cent.",
-     "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3"
-    },
-    {
-     "text": "Goldman said Nscale's pause may be the first sign of Nvidia-backed project financing stalling, with scope for another 8\u201310% cut in AI valuation multiples if it spreads.",
-     "url": "https://www.zerohedge.com/markets/goldman-catches-nscale-may-be-first-crack-bank-nvidia-and-another-8-10-ai-derating-could"
+     "text": "Fed Chairman Kevin Warsh said he was not \"terribly focused on the equity markets per se\", with the S&P 500 selloff close to 10%.",
+     "url": "https://www.wsj.com/finance/stocks/markets-are-freaking-outand-thats-fine-with-kevin-warsh-4af86bf2"
     }
    ]
   },
   {
    "section": "Commodities",
-   "thesis": "Gold slid below $3,650 as sticky US inflation reinforced the Fed's hawkish outlook and the dollar held near a 21-month high.",
-   "url": "https://www.fxstreet.com/news/gold-weakens-below-3-650-as-usd-sits-near-21-month-top-on-fed-hike-bets-and-iran-risks-202612110441",
+   "thesis": "Oil fell to its lowest since August on Friday as US and Israeli political shifts raised hopes of an end to the Iran war; Brent settled 6 per cent lower at $84.77.",
+   "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018",
    "sentences": [
     {
-     "text": "Gold slid below $3,650 as sticky US inflation reinforced the Fed's hawkish outlook and the dollar held near a 21-month high.",
-     "url": "https://www.fxstreet.com/news/gold-weakens-below-3-650-as-usd-sits-near-21-month-top-on-fed-hike-bets-and-iran-risks-202612110441"
+     "text": "Oil fell to its lowest since August on Friday as US and Israeli political shifts raised hopes of an end to the Iran war; Brent settled 6 per cent lower at $84.77.",
+     "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018"
     },
     {
-     "text": "WTI crude fell to a two-and-a-half-week low around $80.25 as an IEA surplus forecast and larger-than-expected US stockpile builds outweighed Middle East tensions.",
-     "url": "https://www.fxstreet.com/news/wti-drops-to-over-two-week-low-below-8050-as-ample-supply-concerns-offset-mideast-risks-202612110200"
+     "text": "Prices rebounded on Monday, Brent reaching $85.42, amid Houthi attacks on Saudi Arabia.",
+     "url": "https://www.investing.com/news/commodities-news/oil-rebounds-from-fourmonth-lows-on-fear-of-more-houthi-attacks-5084180"
+    },
+    {
+     "text": "Iran's Revolutionary Guards said three more tankers hit sea mines since Saturday evening.",
+     "url": "https://www.zerohedge.com/geopolitical/watch-dramatic-chopper-rescue-irgc-says-3-more-tankers-hit-mines"
     }
    ]
   }
