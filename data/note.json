@@ -1,75 +1,79 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-16",
  "sections": [
   {
    "section": "Rates",
-   "thesis": "Federal Reserve officials pressed for more rate hikes after last week's increase to 4%-4.25%, warning inflation may be getting worse.",
-   "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+   "thesis": "Treasury yields fell, led by the short end, as early worry over a hot core producer-price print gave way to falling rate-hike odds.",
+   "url": "https://www.zerohedge.com/markets/nasdaq-death-cross-joins-dow-red-ytd-bonds-bullion-bid-credit-stress-batters-banks",
    "sentences": [
     {
-     "text": "Federal Reserve officials pressed for more rate hikes after last week's increase to 4%-4.25%, warning inflation may be getting worse.",
-     "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
+     "text": "Treasury yields fell, led by the short end, as early worry over a hot core producer-price print gave way to falling rate-hike odds.",
+     "url": "https://www.zerohedge.com/markets/nasdaq-death-cross-joins-dow-red-ytd-bonds-bullion-bid-credit-stress-batters-banks"
     },
     {
-     "text": "Chicago Fed President Austan Goolsbee said \"at best inflation progress has stalled out\"; Governor Christopher Waller said rates had to be hiked two to three more times in 2027.",
-     "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
+     "text": "The 2-year yield fell 3bp while the 30-year rose 1bp, and lower oil prices helped ease the inflation angst.",
+     "url": "https://www.zerohedge.com/markets/nasdaq-death-cross-joins-dow-red-ytd-bonds-bullion-bid-credit-stress-batters-banks"
     },
     {
-     "text": "Markets price a 73.5% probability of a hike at the Jan. 26-27 meeting.",
-     "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
+     "text": "New York Fed President John Williams said he now expects more rate increases next year, calling AI a persistent driver of inflation.",
+     "url": "https://www.wsj.com/finance/stocks/dow-drifts-into-red-amid-inflation-fears-f3d1ad78"
     }
    ]
   },
   {
    "section": "FX",
-   "thesis": "The dollar held near a 21-month high after a seventh straight weekly gain, ahead of European, UK and Japanese central bank decisions this week.",
-   "url": "https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174",
+   "thesis": "The yen hit its weakest in more than four months as USD/JPY broke above 162.00 for the first time since late July, then fell back.",
+   "url": "https://www.fxstreet.com/news/japanese-yen-weakens-again-as-tokyo-repeats-its-promise-to-act-202612152306",
    "sentences": [
     {
-     "text": "The dollar held near a 21-month high after a seventh straight weekly gain, ahead of European, UK and Japanese central bank decisions this week.",
-     "url": "https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174"
+     "text": "The yen hit its weakest in more than four months as USD/JPY broke above 162.00 for the first time since late July, then fell back.",
+     "url": "https://www.fxstreet.com/news/japanese-yen-weakens-again-as-tokyo-repeats-its-promise-to-act-202612152306"
     },
     {
-     "text": "The yen has weakened back to about \u00a5161 as rising US rate expectations lift the dollar.",
-     "url": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada"
+     "text": "Traders appear to see 162.00-164.00 as the range where Japan could buy yen again.",
+     "url": "https://www.fxstreet.com/news/japanese-yen-weakens-again-as-tokyo-repeats-its-promise-to-act-202612152306"
     },
     {
-     "text": "Japan's Tankan index of big manufacturers rose to +27 from +24, ahead of a Bank of Japan meeting ending Friday that is expected to raise rates to 1.5%.",
-     "url": "https://www.investing.com/news/economy-news/japan-business-mood-improves-boj-tankan-shows-5084156"
+     "text": "The Bank of Japan is forecast to raise its rate to 1.50% on Friday, the highest since 1995.",
+     "url": "https://www.fxstreet.com/news/japanese-yen-weakens-again-as-tokyo-repeats-its-promise-to-act-202612152306"
     }
    ]
   },
   {
    "section": "Equities",
-   "thesis": "US stocks recovered on Friday as falling oil prices eased fears over inflation and higher rates, with the Nasdaq 100 up 1.3 per cent after a 3.3 per cent drop on Thursday.",
-   "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf",
+   "thesis": "The Dow lost all its 2026 gains as investors worried further Fed hikes could cool the economy.",
+   "url": "https://www.wsj.com/finance/investing/dow-turns-red-for-2026-as-fed-fears-drag-stocks-959fbae0",
    "sentences": [
     {
-     "text": "US stocks recovered on Friday as falling oil prices eased fears over inflation and higher rates, with the Nasdaq 100 up 1.3 per cent after a 3.3 per cent drop on Thursday.",
-     "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf"
+     "text": "The Dow lost all its 2026 gains as investors worried further Fed hikes could cool the economy.",
+     "url": "https://www.wsj.com/finance/investing/dow-turns-red-for-2026-as-fed-fears-drag-stocks-959fbae0"
     },
     {
-     "text": "Fed Chairman Kevin Warsh said he was not \"terribly focused on the equity markets per se\", with the S&P 500 selloff close to 10%.",
-     "url": "https://www.wsj.com/finance/stocks/markets-are-freaking-outand-thats-fine-with-kevin-warsh-4af86bf2"
+     "text": "The Dow fell 1.6%, the S&P 500 1.3% and the Nasdaq 0.9%, while Nvidia slipped 3.6% after reports it paused AI chip shipments to Chinese customers.",
+     "url": "https://www.wsj.com/finance/stocks/dow-drifts-into-red-amid-inflation-fears-f3d1ad78"
+    },
+    {
+     "text": "Bank stocks are in a bear market, with the KBW index down more than 20 per cent from its August peak on higher rates and cyber risks.",
+     "url": "https://www.ft.com/content/9aa76620-9cfd-4af2-bebd-14f9ebaa8c3e"
     }
    ]
   },
   {
    "section": "Commodities",
-   "thesis": "Oil fell to its lowest since August on Friday as US and Israeli political shifts raised hopes of an end to the Iran war; Brent settled 6 per cent lower at $84.77.",
-   "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018",
+   "thesis": "Oil sits near a four-month low as expectations of rising global inventories next year outweigh attacks on ships around the Strait of Hormuz and Saudi output cuts.",
+   "url": "https://www.fxstreet.com/news/wti-consolidates-around-7550-over-four-month-low-amid-supply-surplus-concerns-202612160113",
    "sentences": [
     {
-     "text": "Oil fell to its lowest since August on Friday as US and Israeli political shifts raised hopes of an end to the Iran war; Brent settled 6 per cent lower at $84.77.",
-     "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018"
+     "text": "Oil sits near a four-month low as expectations of rising global inventories next year outweigh attacks on ships around the Strait of Hormuz and Saudi output cuts.",
+     "url": "https://www.fxstreet.com/news/wti-consolidates-around-7550-over-four-month-low-amid-supply-surplus-concerns-202612160113"
     },
     {
-     "text": "Prices rebounded on Monday, Brent reaching $85.42, amid Houthi attacks on Saudi Arabia.",
-     "url": "https://www.investing.com/news/commodities-news/oil-rebounds-from-fourmonth-lows-on-fear-of-more-houthi-attacks-5084180"
+     "text": "WTI trades around the $75.50 area, near its lowest since August 6.",
+     "url": "https://www.fxstreet.com/news/wti-consolidates-around-7550-over-four-month-low-amid-supply-surplus-concerns-202612160113"
     },
     {
-     "text": "Iran's Revolutionary Guards said three more tankers hit sea mines since Saturday evening.",
-     "url": "https://www.zerohedge.com/geopolitical/watch-dramatic-chopper-rescue-irgc-says-3-more-tankers-hit-mines"
+     "text": "Gold rose back above $3700.",
+     "url": "https://www.zerohedge.com/markets/nasdaq-death-cross-joins-dow-red-ytd-bonds-bullion-bid-credit-stress-batters-banks"
     }
    ]
   }
