@@ -1,87 +1,67 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "sections": [
   {
    "section": "Rates",
-   "thesis": "Treasury yields rose for the first time in six days as a jump in oil offset weak US data.",
-   "url": "https://www.zerohedge.com/markets/banks-big-tech-bounce-bonds-bullion-bitcoin-battered-credit-keeps-cracking",
+   "thesis": "Treasuries sold off as traders moved out of safer assets and back into AI stocks, lifting the 10-year US yield 0.1 percentage points to 5%.",
+   "url": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584",
    "sentences": [
     {
-     "text": "Treasury yields rose for the first time in six days as a jump in oil offset weak US data.",
-     "url": "https://www.zerohedge.com/markets/banks-big-tech-bounce-bonds-bullion-bitcoin-battered-credit-keeps-cracking"
+     "text": "Treasuries sold off as traders moved out of safer assets and back into AI stocks, lifting the 10-year US yield 0.1 percentage points to 5%.",
+     "url": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584"
     },
     {
-     "text": "Goldman pulled forward the third and final Fed hike in its forecast to January from March.",
-     "url": "https://www.zerohedge.com/markets/banks-big-tech-bounce-bonds-bullion-bitcoin-battered-credit-keeps-cracking"
-    },
-    {
-     "text": "UK inflation held at 3.6% against 3.7% forecast, and traders trimmed the chance of a quarter-point Bank of England rise this week to a little under 80%.",
-     "url": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e"
+     "text": "Japan's core inflation excluding fresh food rose to 2.6% in November, and the Bank of Japan is expected to raise its rate to 1.50% on Friday.",
+     "url": "https://www.fxstreet.com/news/japanese-yen-strengthens-on-sticky-inflation-data-ahead-of-anticipated-boj-rate-hike-202612180116"
     }
    ]
   },
   {
    "section": "FX",
-   "thesis": "The dollar's rally is driven largely by the AI boom, helped by higher US interest rates.",
-   "url": "https://www.wsj.com/finance/currencies/the-dollar-is-on-an-ai-fueled-bull-run-7cfe7f5b",
+   "thesis": "The euro rose for a second day from its lowest since March 2025 after the ECB raised its deposit rate by 25 basis points to 2.75%.",
+   "url": "https://www.fxstreet.com/news/euro-extends-hawkish-ecb-inspired-recovery-from-ytd-low-vs-retreating-usd-202612180122",
    "sentences": [
     {
-     "text": "The dollar's rally is driven largely by the AI boom, helped by higher US interest rates.",
-     "url": "https://www.wsj.com/finance/currencies/the-dollar-is-on-an-ai-fueled-bull-run-7cfe7f5b"
+     "text": "The euro rose for a second day from its lowest since March 2025 after the ECB raised its deposit rate by 25 basis points to 2.75%.",
+     "url": "https://www.fxstreet.com/news/euro-extends-hawkish-ecb-inspired-recovery-from-ytd-low-vs-retreating-usd-202612180122"
     },
     {
-     "text": "Foreign investors put a net $1.1 trillion into US stocks and bonds this year through October.",
-     "url": "https://www.wsj.com/finance/currencies/the-dollar-is-on-an-ai-fueled-bull-run-7cfe7f5b"
-    },
-    {
-     "text": "The WSJ Dollar Index is at its highest since March 2025 on hawkish Fed talk.",
-     "url": "https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0"
-    },
-    {
-     "text": "The pound fell 0.8% to $1.274, its lowest since April 2025.",
-     "url": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e"
+     "text": "The pound fell to just above 1.2700 when the Bank of England held at 4.00% by five votes to four, then recovered to just below 1.2800 as the bank said a rise as soon as February is possible.",
+     "url": "https://www.fxstreet.com/news/pound-loses-its-boe-rate-hike-by-a-single-vote-and-rises-anyway-202612172300"
     }
    ]
   },
   {
    "section": "Equities",
-   "thesis": "Tech stocks bounced back, lifting the Nasdaq composite 1.5%, the S&P 500 1.2% and the Dow 0.4%.",
-   "url": "https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0",
+   "thesis": "Tech stocks led a broad rally as investors rushed back into AI, with the Nasdaq composite up 4.1% and the S&P 500 up 3.2%, all 11 sectors higher.",
+   "url": "https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9",
    "sentences": [
     {
-     "text": "Tech stocks bounced back, lifting the Nasdaq composite 1.5%, the S&P 500 1.2% and the Dow 0.4%.",
-     "url": "https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0"
+     "text": "Tech stocks led a broad rally as investors rushed back into AI, with the Nasdaq composite up 4.1% and the S&P 500 up 3.2%, all 11 sectors higher.",
+     "url": "https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9"
     },
     {
-     "text": "An $8.5 billion Apple memory-chip deal sent Micron up nearly 8%.",
-     "url": "https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0"
+     "text": "Nvidia surged 12% as no new damaging revelations emerged from Commerce Secretary Howard Lutnick's Senate testimony on chip smuggling.",
+     "url": "https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9"
     },
     {
-     "text": "China's readout of the Trump-Xi dinner said the US is willing to export more chips to China, without further details.",
-     "url": "https://www.zerohedge.com/markets/stocks-jump-after-beijing-buries-bombshell-bottom-trump-xi-dinner-readout-us-willing-export"
-    },
-    {
-     "text": "Fed vice-chair Michelle Bowman warned that opaque AI financing could bring a large correction in equity valuations.",
-     "url": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e"
+     "text": "Micron fell as much as 8% after hours despite a record quarter, saying NAND memory is softening and price increases are slowing.",
+     "url": "https://www.zerohedge.com/markets/micron-slides-despite-record-quarter-and-another-36-billion-buybacks-beats-keep-getting"
     }
    ]
   },
   {
    "section": "Commodities",
-   "thesis": "WTI crude jumped over 3% on fresh tanker attacks and an unexpected fall in US stockpiles.",
-   "url": "https://www.fxstreet.com/news/wti-jumps-over-3-on-middle-east-tanker-attacks-us-crude-inventories-fall-202612161806",
+   "thesis": "Oil climbed, with US crude futures up over 3%, as Iran's campaign to disrupt US-backed oil convoys included more strikes overnight.",
+   "url": "https://www.wsj.com/finance/stocks/tech-stocks-surge-5a3528f9",
    "sentences": [
     {
-     "text": "WTI crude jumped over 3% on fresh tanker attacks and an unexpected fall in US stockpiles.",
-     "url": "https://www.fxstreet.com/news/wti-jumps-over-3-on-middle-east-tanker-attacks-us-crude-inventories-fall-202612161806"
+     "text": "Oil climbed, with US crude futures up over 3%, as Iran's campaign to disrupt US-backed oil convoys included more strikes overnight.",
+     "url": "https://www.wsj.com/finance/stocks/tech-stocks-surge-5a3528f9"
     },
     {
-     "text": "US crude inventories fell 2.074 million barrels against an expected 500,000-barrel increase.",
-     "url": "https://www.fxstreet.com/news/wti-jumps-over-3-on-middle-east-tanker-attacks-us-crude-inventories-fall-202612161806"
-    },
-    {
-     "text": "Two tankers were hit in the Strait of Hormuz and off Fujairah on Wednesday, after at least seven other strikes since December 13.",
-     "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6"
+     "text": "Iran's Revolutionary Guard said four oil tankers were hit by explosions near the Strait of Hormuz, and US crude stocks fell by 2.074 million barrels against a forecast rise of 500,000.",
+     "url": "https://www.fxstreet.com/news/wti-rises-above-8000-as-iran-steps-up-attacks-on-shipping-crude-oil-inventories-drop-202612180018"
     }
    ]
   }
