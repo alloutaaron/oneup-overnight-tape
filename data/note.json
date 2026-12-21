@@ -1,67 +1,87 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "sections": [
   {
    "section": "Rates",
-   "thesis": "Treasuries sold off as traders moved out of safer assets and back into AI stocks, lifting the 10-year US yield 0.1 percentage points to 5%.",
-   "url": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584",
+   "thesis": "Fed policymakers kept up the case for more hikes, with New York Fed President John Williams saying AI-driven demand \"does imply somewhat higher interest rates\".",
+   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
    "sentences": [
     {
-     "text": "Treasuries sold off as traders moved out of safer assets and back into AI stocks, lifting the 10-year US yield 0.1 percentage points to 5%.",
-     "url": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584"
+     "text": "Fed policymakers kept up the case for more hikes, with New York Fed President John Williams saying AI-driven demand \"does imply somewhat higher interest rates\".",
+     "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
     },
     {
-     "text": "Japan's core inflation excluding fresh food rose to 2.6% in November, and the Bank of Japan is expected to raise its rate to 1.50% on Friday.",
-     "url": "https://www.fxstreet.com/news/japanese-yen-strengthens-on-sticky-inflation-data-ahead-of-anticipated-boj-rate-hike-202612180116"
+     "text": "Markets price an 85% probability of a January hike.",
+     "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+    },
+    {
+     "text": "Treasuries sold off late in the week after a jump in oil and Thursday's data.",
+     "url": "https://www.zerohedge.com/markets/correction-capitulation-claus-banks-broke-nasdaq-death-crossed-credit-crushed-then"
+    },
+    {
+     "text": "Wednesday brings the Fed's preferred inflation gauge.",
+     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/inflation-and-gdp-data-to-kick-off-short-holiday-week-FQabeacoGwwOGXrAZqhy"
     }
    ]
   },
   {
    "section": "FX",
-   "thesis": "The euro rose for a second day from its lowest since March 2025 after the ECB raised its deposit rate by 25 basis points to 2.75%.",
-   "url": "https://www.fxstreet.com/news/euro-extends-hawkish-ecb-inspired-recovery-from-ytd-low-vs-retreating-usd-202612180122",
+   "thesis": "The euro rebounded to around 1.0680 on Monday, supported by the ECB's third hike of the year and bets on another by March.",
+   "url": "https://www.fxstreet.com/news/euro-gains-as-us-dollar-struggles-despite-hawkish-fed-outlook-202612210039",
    "sentences": [
     {
-     "text": "The euro rose for a second day from its lowest since March 2025 after the ECB raised its deposit rate by 25 basis points to 2.75%.",
-     "url": "https://www.fxstreet.com/news/euro-extends-hawkish-ecb-inspired-recovery-from-ytd-low-vs-retreating-usd-202612180122"
+     "text": "The euro rebounded to around 1.0680 on Monday, supported by the ECB's third hike of the year and bets on another by March.",
+     "url": "https://www.fxstreet.com/news/euro-gains-as-us-dollar-struggles-despite-hawkish-fed-outlook-202612210039"
     },
     {
-     "text": "The pound fell to just above 1.2700 when the Bank of England held at 4.00% by five votes to four, then recovered to just below 1.2800 as the bank said a rise as soon as February is possible.",
-     "url": "https://www.fxstreet.com/news/pound-loses-its-boe-rate-hike-by-a-single-vote-and-rises-anyway-202612172300"
+     "text": "Nordea analysts say the rate gap stays dollar-supportive.",
+     "url": "https://www.fxstreet.com/news/euro-gains-as-us-dollar-struggles-despite-hawkish-fed-outlook-202612210039"
+    },
+    {
+     "text": "The yen gave back its gains after the Bank of Japan's hike to a 31-year high, with the dollar back above 161.6 yen on Friday.",
+     "url": "https://www.zerohedge.com/markets/correction-capitulation-claus-banks-broke-nasdaq-death-crossed-credit-crushed-then"
     }
    ]
   },
   {
    "section": "Equities",
-   "thesis": "Tech stocks led a broad rally as investors rushed back into AI, with the Nasdaq composite up 4.1% and the S&P 500 up 3.2%, all 11 sectors higher.",
-   "url": "https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9",
+   "thesis": "US stocks extended Thursday's surge, the S&P 500 closing 1.5% higher on Friday after a 3.2% rally the day before.",
+   "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f",
    "sentences": [
     {
-     "text": "Tech stocks led a broad rally as investors rushed back into AI, with the Nasdaq composite up 4.1% and the S&P 500 up 3.2%, all 11 sectors higher.",
-     "url": "https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9"
+     "text": "US stocks extended Thursday's surge, the S&P 500 closing 1.5% higher on Friday after a 3.2% rally the day before.",
+     "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f"
     },
     {
-     "text": "Nvidia surged 12% as no new damaging revelations emerged from Commerce Secretary Howard Lutnick's Senate testimony on chip smuggling.",
-     "url": "https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9"
+     "text": "Relief over Trump-Xi talks on chips and Howard Lutnick's Senate testimony eased AI-demand worries.",
+     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/what-s-driving-the-stock-rally-today--mjpGRlPm7j0rvoD4bNnx"
     },
     {
-     "text": "Micron fell as much as 8% after hours despite a record quarter, saying NAND memory is softening and price increases are slowing.",
-     "url": "https://www.zerohedge.com/markets/micron-slides-despite-record-quarter-and-another-36-billion-buybacks-beats-keep-getting"
+     "text": "Options positioning, a record expiry and pension buying drove the move more than conviction.",
+     "url": "https://www.zerohedge.com/markets/correction-capitulation-claus-banks-broke-nasdaq-death-crossed-credit-crushed-then"
+    },
+    {
+     "text": "Micron fell 6.2% on conservative guidance.",
+     "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f"
     }
    ]
   },
   {
    "section": "Commodities",
-   "thesis": "Oil climbed, with US crude futures up over 3%, as Iran's campaign to disrupt US-backed oil convoys included more strikes overnight.",
-   "url": "https://www.wsj.com/finance/stocks/tech-stocks-surge-5a3528f9",
+   "thesis": "Iran-backed Houthis struck a gas company in Jeddah with a drone on Sunday, the Saudi-led coalition said.",
+   "url": "https://www.fxstreet.com/news/saudi-led-coalition-says-iran-backed-houthis-strike-jeddah-gas-company-202612202338",
    "sentences": [
     {
-     "text": "Oil climbed, with US crude futures up over 3%, as Iran's campaign to disrupt US-backed oil convoys included more strikes overnight.",
-     "url": "https://www.wsj.com/finance/stocks/tech-stocks-surge-5a3528f9"
+     "text": "Iran-backed Houthis struck a gas company in Jeddah with a drone on Sunday, the Saudi-led coalition said.",
+     "url": "https://www.fxstreet.com/news/saudi-led-coalition-says-iran-backed-houthis-strike-jeddah-gas-company-202612202338"
     },
     {
-     "text": "Iran's Revolutionary Guard said four oil tankers were hit by explosions near the Strait of Hormuz, and US crude stocks fell by 2.074 million barrels against a forecast rise of 500,000.",
-     "url": "https://www.fxstreet.com/news/wti-rises-above-8000-as-iran-steps-up-attacks-on-shipping-crude-oil-inventories-drop-202612180018"
+     "text": "Iran's Revolutionary Guards said four tankers caught fire during oil transfers in the Strait of Hormuz on Saturday.",
+     "url": "https://www.fxstreet.com/news/saudi-led-coalition-says-iran-backed-houthis-strike-jeddah-gas-company-202612202338"
+    },
+    {
+     "text": "Fear of an oil price spike had returned last week with a record day of tanker attacks.",
+     "url": "https://www.zerohedge.com/markets/correction-capitulation-claus-banks-broke-nasdaq-death-crossed-credit-crushed-then"
     }
    ]
   }
