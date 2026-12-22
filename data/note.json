@@ -1,87 +1,83 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "sections": [
   {
    "section": "Rates",
-   "thesis": "Fed policymakers kept up the case for more hikes, with New York Fed President John Williams saying AI-driven demand \"does imply somewhat higher interest rates\".",
-   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "thesis": "US Treasury yields rose amid growing bets that the Federal Reserve will raise interest rates next year, with the 10-year back above 5% and the 2-year at 4.86%.",
+   "url": "https://www.fxstreet.com/news/gold-falls-to-near-3-600-on-higher-us-yields-ahead-of-us-pce-inflation-data-202612212320",
    "sentences": [
     {
-     "text": "Fed policymakers kept up the case for more hikes, with New York Fed President John Williams saying AI-driven demand \"does imply somewhat higher interest rates\".",
-     "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+     "text": "US Treasury yields rose amid growing bets that the Federal Reserve will raise interest rates next year, with the 10-year back above 5% and the 2-year at 4.86%.",
+     "url": "https://www.fxstreet.com/news/gold-falls-to-near-3-600-on-higher-us-yields-ahead-of-us-pce-inflation-data-202612212320"
     },
     {
-     "text": "Markets price an 85% probability of a January hike.",
-     "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+     "text": "Markets price a nearly 82.7% chance of a quarter-point rise in January.",
+     "url": "https://www.fxstreet.com/news/gold-falls-to-near-3-600-on-higher-us-yields-ahead-of-us-pce-inflation-data-202612212320"
     },
     {
-     "text": "Treasuries sold off late in the week after a jump in oil and Thursday's data.",
-     "url": "https://www.zerohedge.com/markets/correction-capitulation-claus-banks-broke-nasdaq-death-crossed-credit-crushed-then"
-    },
-    {
-     "text": "Wednesday brings the Fed's preferred inflation gauge.",
-     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/inflation-and-gdp-data-to-kick-off-short-holiday-week-FQabeacoGwwOGXrAZqhy"
+     "text": "November core PCE inflation, due Wednesday, is forecast at 3.3% for a second month.",
+     "url": "https://www.fxstreet.com/news/euro-recovers-half-of-fridays-loss-as-the-dollar-falls-202612212201"
     }
    ]
   },
   {
    "section": "FX",
-   "thesis": "The euro rebounded to around 1.0680 on Monday, supported by the ECB's third hike of the year and bets on another by March.",
-   "url": "https://www.fxstreet.com/news/euro-gains-as-us-dollar-struggles-despite-hawkish-fed-outlook-202612210039",
+   "thesis": "The dollar index eased from a 21-month high as rising stocks cut demand for the currency after eight weekly gains in a row.",
+   "url": "https://www.fxstreet.com/news/euro-recovers-half-of-fridays-loss-as-the-dollar-falls-202612212201",
    "sentences": [
     {
-     "text": "The euro rebounded to around 1.0680 on Monday, supported by the ECB's third hike of the year and bets on another by March.",
-     "url": "https://www.fxstreet.com/news/euro-gains-as-us-dollar-struggles-despite-hawkish-fed-outlook-202612210039"
+     "text": "The dollar index eased from a 21-month high as rising stocks cut demand for the currency after eight weekly gains in a row.",
+     "url": "https://www.fxstreet.com/news/euro-recovers-half-of-fridays-loss-as-the-dollar-falls-202612212201"
     },
     {
-     "text": "Nordea analysts say the rate gap stays dollar-supportive.",
-     "url": "https://www.fxstreet.com/news/euro-gains-as-us-dollar-struggles-despite-hawkish-fed-outlook-202612210039"
+     "text": "The euro recovered about half of Friday's loss, trading just under 1.0700.",
+     "url": "https://www.fxstreet.com/news/euro-recovers-half-of-fridays-loss-as-the-dollar-falls-202612212201"
     },
     {
-     "text": "The yen gave back its gains after the Bank of Japan's hike to a 31-year high, with the dollar back above 161.6 yen on Friday.",
-     "url": "https://www.zerohedge.com/markets/correction-capitulation-claus-banks-broke-nasdaq-death-crossed-credit-crushed-then"
+     "text": "The yen was still not far from a four-month low of 161.75 per dollar in Asian trading on Tuesday.",
+     "url": "https://www.investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298"
     }
    ]
   },
   {
    "section": "Equities",
-   "thesis": "US stocks extended Thursday's surge, the S&P 500 closing 1.5% higher on Friday after a 3.2% rally the day before.",
-   "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f",
+   "thesis": "The S&P 500 rose for a fourth session to its highest since December 4, led by a few very large companies.",
+   "url": "https://www.fxstreet.com/news/big-tech-lifts-sp-500-to-a-two-week-high-despite-5-yields-202612212136",
    "sentences": [
     {
-     "text": "US stocks extended Thursday's surge, the S&P 500 closing 1.5% higher on Friday after a 3.2% rally the day before.",
-     "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f"
+     "text": "The S&P 500 rose for a fourth session to its highest since December 4, led by a few very large companies.",
+     "url": "https://www.fxstreet.com/news/big-tech-lifts-sp-500-to-a-two-week-high-despite-5-yields-202612212136"
     },
     {
-     "text": "Relief over Trump-Xi talks on chips and Howard Lutnick's Senate testimony eased AI-demand worries.",
-     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/what-s-driving-the-stock-rally-today--mjpGRlPm7j0rvoD4bNnx"
+     "text": "It gained 0.7%, while the PHLX Semiconductor index ended down 0.7%.",
+     "url": "https://www.wsj.com/finance/stocks/stocks-climb-but-tech-is-mixed-5c69f012"
     },
     {
-     "text": "Options positioning, a record expiry and pension buying drove the move more than conviction.",
-     "url": "https://www.zerohedge.com/markets/correction-capitulation-claus-banks-broke-nasdaq-death-crossed-credit-crushed-then"
+     "text": "The House then voted 331-0 to send President Trump a bill tightening chip export controls.",
+     "url": "https://www.zerohedge.com/markets/china-will-surely-retaliate-congress-one-vote-away-handing-trump-chip-bill-could-blow-truce"
     },
     {
-     "text": "Micron fell 6.2% on conservative guidance.",
-     "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f"
+     "text": "Asian shares weakened on Tuesday as the vote revived worries about the AI trade, with South Korea's Kospi down 2%.",
+     "url": "https://www.investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298"
     }
    ]
   },
   {
    "section": "Commodities",
-   "thesis": "Iran-backed Houthis struck a gas company in Jeddah with a drone on Sunday, the Saudi-led coalition said.",
-   "url": "https://www.fxstreet.com/news/saudi-led-coalition-says-iran-backed-houthis-strike-jeddah-gas-company-202612202338",
+   "thesis": "European gas prices fell to their lowest in almost four months as mild weather, weak Asian demand and robust Middle East shipments eased supply fears.",
+   "url": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f",
    "sentences": [
     {
-     "text": "Iran-backed Houthis struck a gas company in Jeddah with a drone on Sunday, the Saudi-led coalition said.",
-     "url": "https://www.fxstreet.com/news/saudi-led-coalition-says-iran-backed-houthis-strike-jeddah-gas-company-202612202338"
+     "text": "European gas prices fell to their lowest in almost four months as mild weather, weak Asian demand and robust Middle East shipments eased supply fears.",
+     "url": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f"
     },
     {
-     "text": "Iran's Revolutionary Guards said four tankers caught fire during oil transfers in the Strait of Hormuz on Saturday.",
-     "url": "https://www.fxstreet.com/news/saudi-led-coalition-says-iran-backed-houthis-strike-jeddah-gas-company-202612202338"
+     "text": "Dutch futures fell almost 8% to \u20ac65.99 per megawatt hour on Monday before rebounding to \u20ac68.",
+     "url": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f"
     },
     {
-     "text": "Fear of an oil price spike had returned last week with a record day of tanker attacks.",
-     "url": "https://www.zerohedge.com/markets/correction-capitulation-claus-banks-broke-nasdaq-death-crossed-credit-crushed-then"
+     "text": "Brent crude settled 0.7% higher on Monday as attacks on Middle East shipping raised supply concerns, though an expected glut next year capped gains.",
+     "url": "https://www.investing.com/news/commodities-news/oil-holds-gains-as-middle-east-shipping-attacks-fuel-supply-concerns-5099297"
     }
    ]
   }
