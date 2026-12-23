@@ -1,83 +1,87 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "sections": [
   {
    "section": "Rates",
-   "thesis": "US Treasury yields rose amid growing bets that the Federal Reserve will raise interest rates next year, with the 10-year back above 5% and the 2-year at 4.86%.",
-   "url": "https://www.fxstreet.com/news/gold-falls-to-near-3-600-on-higher-us-yields-ahead-of-us-pce-inflation-data-202612212320",
+   "thesis": "US Treasuries ended little changed as a slump in consumer confidence offset higher crude prices.",
+   "url": "https://www.zerohedge.com/markets/stocks-stall-chip-controls-chuting-confidence-bonds-shrug-crude-jump-bullion-keeps-bleeding",
    "sentences": [
     {
-     "text": "US Treasury yields rose amid growing bets that the Federal Reserve will raise interest rates next year, with the 10-year back above 5% and the 2-year at 4.86%.",
-     "url": "https://www.fxstreet.com/news/gold-falls-to-near-3-600-on-higher-us-yields-ahead-of-us-pce-inflation-data-202612212320"
+     "text": "US Treasuries ended little changed as a slump in consumer confidence offset higher crude prices.",
+     "url": "https://www.zerohedge.com/markets/stocks-stall-chip-controls-chuting-confidence-bonds-shrug-crude-jump-bullion-keeps-bleeding"
     },
     {
-     "text": "Markets price a nearly 82.7% chance of a quarter-point rise in January.",
-     "url": "https://www.fxstreet.com/news/gold-falls-to-near-3-600-on-higher-us-yields-ahead-of-us-pce-inflation-data-202612212320"
+     "text": "The 10-year yield settled unchanged at 5.016% and the 2-year slipped to 4.843%.",
+     "url": "https://www.zerohedge.com/markets/indices-hit-tech-slide-after-house-passed-chip-export-bill-newsquawk-us-market-wrap"
     },
     {
-     "text": "November core PCE inflation, due Wednesday, is forecast at 3.3% for a second month.",
-     "url": "https://www.fxstreet.com/news/euro-recovers-half-of-fridays-loss-as-the-dollar-falls-202612212201"
+     "text": "Consumer confidence dropped 10.2 points to 92.2 in December.",
+     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026/card/what-s-moving-markets-today--O04A9EAewl9plvnh4tIG"
+    },
+    {
+     "text": "Futures price a roughly 85% chance of a quarter-point Fed rise in January, with the Fed's preferred inflation gauge due Wednesday.",
+     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026/card/gdp-inflation-data-what-to-watch-during-the-holiday-week-thBoqyICCWoNus5r8X6h"
     }
    ]
   },
   {
    "section": "FX",
-   "thesis": "The dollar index eased from a 21-month high as rising stocks cut demand for the currency after eight weekly gains in a row.",
-   "url": "https://www.fxstreet.com/news/euro-recovers-half-of-fridays-loss-as-the-dollar-falls-202612212201",
+   "thesis": "The dollar steadied near a 21-month high in thin holiday trading as investors awaited the US inflation data.",
+   "url": "https://www.investing.com/news/economy-news/dollar-steadies-near-21month-high-as-us-inflation-test-looms-5101801",
    "sentences": [
     {
-     "text": "The dollar index eased from a 21-month high as rising stocks cut demand for the currency after eight weekly gains in a row.",
-     "url": "https://www.fxstreet.com/news/euro-recovers-half-of-fridays-loss-as-the-dollar-falls-202612212201"
+     "text": "The dollar steadied near a 21-month high in thin holiday trading as investors awaited the US inflation data.",
+     "url": "https://www.investing.com/news/economy-news/dollar-steadies-near-21month-high-as-us-inflation-test-looms-5101801"
     },
     {
-     "text": "The euro recovered about half of Friday's loss, trading just under 1.0700.",
-     "url": "https://www.fxstreet.com/news/euro-recovers-half-of-fridays-loss-as-the-dollar-falls-202612212201"
+     "text": "It weakened 0.1% to 161.61 yen on Wednesday after Bank of Japan minutes showed members agreed on the need to keep raising rates.",
+     "url": "https://www.investing.com/news/economy-news/dollar-steadies-near-21month-high-as-us-inflation-test-looms-5101801"
     },
     {
-     "text": "The yen was still not far from a four-month low of 161.75 per dollar in Asian trading on Tuesday.",
-     "url": "https://www.investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298"
+     "text": "The euro, down almost 9% this year to $1.07, is on course for its biggest annual drop since 2015.",
+     "url": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602"
     }
    ]
   },
   {
    "section": "Equities",
-   "thesis": "The S&P 500 rose for a fourth session to its highest since December 4, led by a few very large companies.",
-   "url": "https://www.fxstreet.com/news/big-tech-lifts-sp-500-to-a-two-week-high-despite-5-yields-202612212136",
+   "thesis": "Chip stocks slid as new US curbs on AI chip exports to China threatened to reignite trade tensions.",
+   "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215",
    "sentences": [
     {
-     "text": "The S&P 500 rose for a fourth session to its highest since December 4, led by a few very large companies.",
-     "url": "https://www.fxstreet.com/news/big-tech-lifts-sp-500-to-a-two-week-high-despite-5-yields-202612212136"
+     "text": "Chip stocks slid as new US curbs on AI chip exports to China threatened to reignite trade tensions.",
+     "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215"
     },
     {
-     "text": "It gained 0.7%, while the PHLX Semiconductor index ended down 0.7%.",
-     "url": "https://www.wsj.com/finance/stocks/stocks-climb-but-tech-is-mixed-5c69f012"
+     "text": "The Nasdaq 100 closed down 1.3%, with Nvidia falling 4.6%.",
+     "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215"
     },
     {
-     "text": "The House then voted 331-0 to send President Trump a bill tightening chip export controls.",
-     "url": "https://www.zerohedge.com/markets/china-will-surely-retaliate-congress-one-vote-away-handing-trump-chip-bill-could-blow-truce"
+     "text": "S&P Global Ratings also cut Nvidia's credit rating one notch to AA-, citing deficiencies in executive oversight.",
+     "url": "https://www.zerohedge.com/markets/sp-downgrades-nvidia-aa-outlook-negative-cds-asks-what-took-so-long"
     },
     {
-     "text": "Asian shares weakened on Tuesday as the vote revived worries about the AI trade, with South Korea's Kospi down 2%.",
-     "url": "https://www.investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298"
+     "text": "The export bill awaits President Trump's signature.",
+     "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215"
     }
    ]
   },
   {
    "section": "Commodities",
-   "thesis": "European gas prices fell to their lowest in almost four months as mild weather, weak Asian demand and robust Middle East shipments eased supply fears.",
-   "url": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f",
+   "thesis": "Oil rose more than 3% on Tuesday after Yemen's Houthis said they had attacked Saudi energy facilities and Iran said explosives had struck four tankers in the Strait of Hormuz.",
+   "url": "https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838",
    "sentences": [
     {
-     "text": "European gas prices fell to their lowest in almost four months as mild weather, weak Asian demand and robust Middle East shipments eased supply fears.",
-     "url": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f"
+     "text": "Oil rose more than 3% on Tuesday after Yemen's Houthis said they had attacked Saudi energy facilities and Iran said explosives had struck four tankers in the Strait of Hormuz.",
+     "url": "https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838"
     },
     {
-     "text": "Dutch futures fell almost 8% to \u20ac65.99 per megawatt hour on Monday before rebounding to \u20ac68.",
-     "url": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f"
+     "text": "Brent eased 0.5% to $93.42 in Asian trading on Wednesday after President Trump said there were no plans to attack Iran.",
+     "url": "https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838"
     },
     {
-     "text": "Brent crude settled 0.7% higher on Monday as attacks on Middle East shipping raised supply concerns, though an expected glut next year capped gains.",
-     "url": "https://www.investing.com/news/commodities-news/oil-holds-gains-as-middle-east-shipping-attacks-fuel-supply-concerns-5099297"
+     "text": "Gold fell to around a three-week low near $3,600 as high energy prices stoked inflation concerns.",
+     "url": "https://www.fxstreet.com/news/gold-falls-to-three-week-low-near-3-600-ahead-us-pce-inflation-data-202612222312"
     }
    ]
   }
