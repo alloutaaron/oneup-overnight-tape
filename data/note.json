@@ -1,87 +1,83 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "sections": [
   {
    "section": "Rates",
-   "thesis": "Treasury yields were little changed on Wednesday, with the 10-year just above 5%, even though US inflation stayed well above the Fed's 2% target.",
-   "url": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004",
+   "thesis": "Expectations of further Fed rate hikes in 2027 were reinforced by Wednesday's US data, with PCE prices up 3.8% from a year earlier in November and third-quarter growth confirmed at 4.3%.",
+   "url": "https://www.fxstreet.com/news/united-states-dollar-index-remains-range-bound-near-21-month-highs-202612241304",
    "sentences": [
     {
-     "text": "Treasury yields were little changed on Wednesday, with the 10-year just above 5%, even though US inflation stayed well above the Fed's 2% target.",
-     "url": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004"
+     "text": "Expectations of further Fed rate hikes in 2027 were reinforced by Wednesday's US data, with PCE prices up 3.8% from a year earlier in November and third-quarter growth confirmed at 4.3%.",
+     "url": "https://www.fxstreet.com/news/united-states-dollar-index-remains-range-bound-near-21-month-highs-202612241304"
     },
     {
-     "text": "The reaction was muted because a January rate rise was largely priced in, although core inflation reached 3.4%, the highest since November 2023.",
+     "text": "Core PCE inflation reached 3.4%, the highest since November 2023.",
      "url": "https://www.zerohedge.com/markets/feds-favorite-inflation-indicator-hits-fresh-3-year-high-hotels-lawyers-airlines-eat"
     },
     {
-     "text": "Markets see an 86.1% chance of that rise, up from 83.0% before the data.",
-     "url": "https://www.fxstreet.com/news/forex-today-us-dollar-softens-in-subdued-pre-christmas-trading-202612240654"
+     "text": "Ten-year Treasury yields hovered around 5.03% on Thursday.",
+     "url": "https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb"
     },
     {
-     "text": "The Fed decides on January 27.",
-     "url": "https://www.zerohedge.com/markets/feds-favorite-inflation-indicator-hits-fresh-3-year-high-hotels-lawyers-airlines-eat"
+     "text": "Treasury auctions resume on Monday with 2- and 5-year notes.",
+     "url": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
     }
    ]
   },
   {
    "section": "FX",
-   "thesis": "The dollar softened in thin holiday trading on Thursday, its index around 106.25.",
-   "url": "https://www.fxstreet.com/news/forex-today-us-dollar-softens-in-subdued-pre-christmas-trading-202612240654",
+   "thesis": "The dollar index slipped to around 106.23 on Thursday, below last week's 21-month high of 106.65, as the six-month extension of the US-China trade truce improved risk sentiment.",
+   "url": "https://www.fxstreet.com/news/united-states-dollar-index-remains-range-bound-near-21-month-highs-202612241304",
    "sentences": [
     {
-     "text": "The dollar softened in thin holiday trading on Thursday, its index around 106.25.",
+     "text": "The dollar index slipped to around 106.23 on Thursday, below last week's 21-month high of 106.65, as the six-month extension of the US-China trade truce improved risk sentiment.",
+     "url": "https://www.fxstreet.com/news/united-states-dollar-index-remains-range-bound-near-21-month-highs-202612241304"
+    },
+    {
+     "text": "The Australian dollar rose above 0.6500, supported by the truce.",
      "url": "https://www.fxstreet.com/news/forex-today-us-dollar-softens-in-subdued-pre-christmas-trading-202612240654"
     },
     {
-     "text": "It weakened despite firmer Fed expectations, while the US-China truce extension lifted the offshore yuan to around 6.6860 per dollar.",
-     "url": "https://www.fxstreet.com/news/chinese-yuan-gains-on-us-china-trade-truce-rollover-202612240451"
-    },
-    {
-     "text": "The yen was nearly unchanged below 162.00, caught between intervention speculation and uncertainty over Bank of Japan rate rises.",
-     "url": "https://www.fxstreet.com/news/japanese-yen-extends-range-play-amid-looming-intervention-risks-boj-uncertainty-202612240544"
+     "text": "The yen weakened to just under 162.00 per dollar, close to the levels that triggered a coordinated US-Japan intervention in July.",
+     "url": "https://www.fxstreet.com/news/japanese-yen-dips-towards-16200-as-us-data-backs-fed-tightening-bets-202612241132"
     }
    ]
   },
   {
    "section": "Equities",
-   "thesis": "US stocks extended their year-end rally on Wednesday, with the S&P 500 up 0.8% and the Nasdaq Composite up 1.1%.",
-   "url": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004",
+   "thesis": "Wall Street ended higher on Thursday, helped by megacap stocks and the truce extension, with the S&P 500 up 0.71% on the day and 1.78% on the week.",
+   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746",
    "sentences": [
     {
-     "text": "US stocks extended their year-end rally on Wednesday, with the S&P 500 up 0.8% and the Nasdaq Composite up 1.1%.",
-     "url": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004"
+     "text": "Wall Street ended higher on Thursday, helped by megacap stocks and the truce extension, with the S&P 500 up 0.71% on the day and 1.78% on the week.",
+     "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746"
     },
     {
-     "text": "Chip shares were volatile as investors awaited the fate of a bill to restrict advanced chip exports, but the PHLX Semiconductor index ended up 1.8%.",
-     "url": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004"
+     "text": "Trump said he will sign new export controls aimed at curbing the flow of US AI chips to China.",
+     "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2"
     },
     {
-     "text": "Washington and Beijing extended their trade truce by six months, until July 10 2027.",
-     "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5"
-    },
-    {
-     "text": "Trump has until January 1 or 2 to sign the chip bill or send it back.",
-     "url": "https://www.zerohedge.com/markets/us-china-extend-trade-truce-july-10-which-means-nothing-if-chip-bill-becomes-law"
+     "text": "US stock markets are closed on Friday.",
+     "url": "https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb"
     }
    ]
   },
   {
    "section": "Commodities",
-   "thesis": "Brent fell 3.5% to $90.60 on Wednesday after Trump said there was \"no immediate plan\" for new strikes on Iran.",
-   "url": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294",
+   "thesis": "Crude prices declined after the US held off on further military action against Iran, with WTI around $80.60 a barrel in European trading on Thursday.",
+   "url": "https://www.fxstreet.com/news/wti-slips-to-near-8050-as-us-restraints-iran-strikes-rising-crude-stocks-202612240806",
    "sentences": [
     {
-     "text": "Brent fell 3.5% to $90.60 on Wednesday after Trump said there was \"no immediate plan\" for new strikes on Iran.",
+     "text": "Crude prices declined after the US held off on further military action against Iran, with WTI around $80.60 a barrel in European trading on Thursday.",
+     "url": "https://www.fxstreet.com/news/wti-slips-to-near-8050-as-us-restraints-iran-strikes-rising-crude-stocks-202612240806"
+    },
+    {
+     "text": "Goldman Sachs analysts forecast Brent in the \"high 70s\" by the end of 2027, in an article dated 23 December.",
      "url": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294"
     },
     {
-     "text": "His remarks eased fears of supply disruption, and US crude stockpiles rose 828,000 barrels when a fall was expected.",
-     "url": "https://www.fxstreet.com/news/wti-drifts-lower-below-8100-as-trump-says-no-near-plan-to-strike-iran-202612240018"
-    },
-    {
-     "text": "Gold rose 0.8% to $3,655.61 an ounce on Thursday as the dollar retreated.",
-     "url": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650"
+     "text": "Gold rose 0.59% to around $3,641, supported by a softer dollar.",
+     "url": "https://www.fxstreet.com/news/gold-gains-ground-above-3-600-but-hawkish-fed-outlook-remains-a-headwind-202612241106"
     }
    ]
   }
