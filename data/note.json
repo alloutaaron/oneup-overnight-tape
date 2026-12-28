@@ -1,83 +1,79 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-28",
  "sections": [
   {
    "section": "Rates",
-   "thesis": "Expectations of further Fed rate hikes in 2027 were reinforced by Wednesday's US data, with PCE prices up 3.8% from a year earlier in November and third-quarter growth confirmed at 4.3%.",
-   "url": "https://www.fxstreet.com/news/united-states-dollar-index-remains-range-bound-near-21-month-highs-202612241304",
+   "thesis": "The US 10-year yield held above 5% on Thursday as firm inflation data and a better appetite for risk eroded demand for safe assets.",
+   "url": "https://www.investing.com/news/forex-news/us-yields-hover-above-5-after-hitting-twoweek-highs-on-sticky-inflation-fears-5103843",
    "sentences": [
     {
-     "text": "Expectations of further Fed rate hikes in 2027 were reinforced by Wednesday's US data, with PCE prices up 3.8% from a year earlier in November and third-quarter growth confirmed at 4.3%.",
-     "url": "https://www.fxstreet.com/news/united-states-dollar-index-remains-range-bound-near-21-month-highs-202612241304"
+     "text": "The US 10-year yield held above 5% on Thursday as firm inflation data and a better appetite for risk eroded demand for safe assets.",
+     "url": "https://www.investing.com/news/forex-news/us-yields-hover-above-5-after-hitting-twoweek-highs-on-sticky-inflation-fears-5103843"
     },
     {
-     "text": "Core PCE inflation reached 3.4%, the highest since November 2023.",
-     "url": "https://www.zerohedge.com/markets/feds-favorite-inflation-indicator-hits-fresh-3-year-high-hotels-lawyers-airlines-eat"
+     "text": "Core PCE inflation hit 3.4% in November, the highest since November 2023, and futures put the odds of a January Fed hike near 85%.",
+     "url": "https://www.zerohedge.com/markets/death-cross-setup-has-only-happened-4-times-1950-last-1999-heres-levels-watch-monday"
     },
     {
-     "text": "Ten-year Treasury yields hovered around 5.03% on Thursday.",
-     "url": "https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb"
-    },
-    {
-     "text": "Treasury auctions resume on Monday with 2- and 5-year notes.",
-     "url": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
+     "text": "Next come $183 billion of Treasury note sales on Monday and Tuesday, then Fed minutes on Wednesday.",
+     "url": "https://www.zerohedge.com/markets/death-cross-setup-has-only-happened-4-times-1950-last-1999-heres-levels-watch-monday"
     }
    ]
   },
   {
    "section": "FX",
-   "thesis": "The dollar index slipped to around 106.23 on Thursday, below last week's 21-month high of 106.65, as the six-month extension of the US-China trade truce improved risk sentiment.",
-   "url": "https://www.fxstreet.com/news/united-states-dollar-index-remains-range-bound-near-21-month-highs-202612241304",
+   "thesis": "The yuan weakened on Friday as Beijing's objection to new US chip export curbs raised fears of renewed trade tensions.",
+   "url": "https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072",
    "sentences": [
     {
-     "text": "The dollar index slipped to around 106.23 on Thursday, below last week's 21-month high of 106.65, as the six-month extension of the US-China trade truce improved risk sentiment.",
-     "url": "https://www.fxstreet.com/news/united-states-dollar-index-remains-range-bound-near-21-month-highs-202612241304"
+     "text": "The yuan weakened on Friday as Beijing's objection to new US chip export curbs raised fears of renewed trade tensions.",
+     "url": "https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072"
     },
     {
-     "text": "The Australian dollar rose above 0.6500, supported by the truce.",
-     "url": "https://www.fxstreet.com/news/forex-today-us-dollar-softens-in-subdued-pre-christmas-trading-202612240654"
+     "text": "China's foreign ministry warned of \"resolute countermeasures\".",
+     "url": "https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072"
     },
     {
-     "text": "The yen weakened to just under 162.00 per dollar, close to the levels that triggered a coordinated US-Japan intervention in July.",
-     "url": "https://www.fxstreet.com/news/japanese-yen-dips-towards-16200-as-us-data-backs-fed-tightening-bets-202612241132"
+     "text": "Separately, Citi expects the dollar to hold mostly around \u00a5160 until the Fed turns to rate cuts, which it sees in the second quarter of 2027.",
+     "url": "https://www.investing.com/news/forex-news/citis-2027-usdjpy-forecast-key-rate-drivers-and-currency-targets-5104134"
     }
    ]
   },
   {
    "section": "Equities",
-   "thesis": "Wall Street ended higher on Thursday, helped by megacap stocks and the truce extension, with the S&P 500 up 0.71% on the day and 1.78% on the week.",
-   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746",
+   "thesis": "US stock futures slipped on Sunday evening after Trump said he would let a bill tightening AI chip exports to China become law without his signature.",
+   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218",
    "sentences": [
     {
-     "text": "Wall Street ended higher on Thursday, helped by megacap stocks and the truce extension, with the S&P 500 up 0.71% on the day and 1.78% on the week.",
-     "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746"
+     "text": "US stock futures slipped on Sunday evening after Trump said he would let a bill tightening AI chip exports to China become law without his signature.",
+     "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218"
     },
     {
-     "text": "Trump said he will sign new export controls aimed at curbing the flow of US AI chips to China.",
-     "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2"
+     "text": "Nasdaq 100 futures fell 0.4%, with investors concerned the curbs could hurt US chipmakers and provoke Beijing.",
+     "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218"
     },
     {
-     "text": "US stock markets are closed on Friday.",
-     "url": "https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb"
+     "text": "The bill is on track to become law on 1 January.",
+     "url": "https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214"
     }
    ]
   },
   {
    "section": "Commodities",
-   "thesis": "Crude prices declined after the US held off on further military action against Iran, with WTI around $80.60 a barrel in European trading on Thursday.",
-   "url": "https://www.fxstreet.com/news/wti-slips-to-near-8050-as-us-restraints-iran-strikes-rising-crude-stocks-202612240806",
+   "thesis": "Oil fell for a second session on Thursday as resilient shipments through the Strait of Hormuz eased supply concerns.",
+   "url": "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605",
    "sentences": [
     {
-     "text": "Crude prices declined after the US held off on further military action against Iran, with WTI around $80.60 a barrel in European trading on Thursday.",
-     "url": "https://www.fxstreet.com/news/wti-slips-to-near-8050-as-us-restraints-iran-strikes-rising-crude-stocks-202612240806"
+     "text": "Oil fell for a second session on Thursday as resilient shipments through the Strait of Hormuz eased supply concerns.",
+     "url": "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605"
     },
     {
-     "text": "Goldman Sachs analysts forecast Brent in the \"high 70s\" by the end of 2027, in an article dated 23 December.",
-     "url": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294"
+     "text": "Iran's military said on Saturday that four tankers caught fire after hitting mines near the strait.",
+     "url": "https://www.investing.com/news/economy-news/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz-5104140"
     },
     {
-     "text": "Gold rose 0.59% to around $3,641, supported by a softer dollar.",
-     "url": "https://www.fxstreet.com/news/gold-gains-ground-above-3-600-but-hawkish-fed-outlook-remains-a-headwind-202612241106"
+     "text": "Gold is down 15% this year as US rates rose, though analysts' median forecast is about $4,500 an ounce by end-2027.",
+     "url": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d"
     }
    ]
   }
