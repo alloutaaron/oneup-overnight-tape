@@ -1,79 +1,87 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "sections": [
   {
    "section": "Rates",
-   "thesis": "The US 10-year yield held above 5% on Thursday as firm inflation data and a better appetite for risk eroded demand for safe assets.",
-   "url": "https://www.investing.com/news/forex-news/us-yields-hover-above-5-after-hitting-twoweek-highs-on-sticky-inflation-fears-5103843",
+   "thesis": "Government bonds sold off worldwide on Tuesday, with weak demand at two US auctions adding to concerns about sticky inflation and further rate hikes in 2027.",
+   "url": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a",
    "sentences": [
     {
-     "text": "The US 10-year yield held above 5% on Thursday as firm inflation data and a better appetite for risk eroded demand for safe assets.",
-     "url": "https://www.investing.com/news/forex-news/us-yields-hover-above-5-after-hitting-twoweek-highs-on-sticky-inflation-fears-5103843"
+     "text": "Government bonds sold off worldwide on Tuesday, with weak demand at two US auctions adding to concerns about sticky inflation and further rate hikes in 2027.",
+     "url": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a"
     },
     {
-     "text": "Core PCE inflation hit 3.4% in November, the highest since November 2023, and futures put the odds of a January Fed hike near 85%.",
-     "url": "https://www.zerohedge.com/markets/death-cross-setup-has-only-happened-4-times-1950-last-1999-heres-levels-watch-monday"
+     "text": "The US 10-year yield briefly crossed 5.100%, its highest intraday level since 19 November.",
+     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026/card/treasury-yields-jump-rocking-the-holiday-quiet-VnlbVCTfaN9sc1ggUxCt"
     },
     {
-     "text": "Next come $183 billion of Treasury note sales on Monday and Tuesday, then Fed minutes on Wednesday.",
-     "url": "https://www.zerohedge.com/markets/death-cross-setup-has-only-happened-4-times-1950-last-1999-heres-levels-watch-monday"
+     "text": "Demand at Monday's 5-year sale, measured by bids relative to the amount sold, was the lowest since September.",
+     "url": "https://www.zerohedge.com/markets/futures-slip-global-bond-rout-sends-10y-yield-510-ahead-years-final-coupon-auction"
+    },
+    {
+     "text": "Next come a $44 billion 7-year auction later on Tuesday and Fed minutes on Wednesday.",
+     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026/card/treasury-yields-jump-rocking-the-holiday-quiet-VnlbVCTfaN9sc1ggUxCt"
     }
    ]
   },
   {
    "section": "FX",
-   "thesis": "The yuan weakened on Friday as Beijing's objection to new US chip export curbs raised fears of renewed trade tensions.",
-   "url": "https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072",
+   "thesis": "The dollar index held near its highest since March 2025 on Tuesday, supported by Fed hike bets and geopolitical uncertainty.",
+   "url": "https://www.fxstreet.com/news/us-dollar-index-dxy-hovers-around-10650-near-21-month-top-as-bulls-await-fomc-minutes-202612290802",
    "sentences": [
     {
-     "text": "The yuan weakened on Friday as Beijing's objection to new US chip export curbs raised fears of renewed trade tensions.",
-     "url": "https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072"
+     "text": "The dollar index held near its highest since March 2025 on Tuesday, supported by Fed hike bets and geopolitical uncertainty.",
+     "url": "https://www.fxstreet.com/news/us-dollar-index-dxy-hovers-around-10650-near-21-month-top-as-bulls-await-fomc-minutes-202612290802"
     },
     {
-     "text": "China's foreign ministry warned of \"resolute countermeasures\".",
-     "url": "https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072"
+     "text": "Futures put the chance of a January hike above 80%.",
+     "url": "https://www.fxstreet.com/news/us-dollar-index-dxy-hovers-around-10650-near-21-month-top-as-bulls-await-fomc-minutes-202612290802"
     },
     {
-     "text": "Separately, Citi expects the dollar to hold mostly around \u00a5160 until the Fed turns to rate cuts, which it sees in the second quarter of 2027.",
-     "url": "https://www.investing.com/news/forex-news/citis-2027-usdjpy-forecast-key-rate-drivers-and-currency-targets-5104134"
+     "text": "The yen sat at a five-month low of 162.80 per dollar, a level that has prompted Tokyo to intervene before.",
+     "url": "https://www.fxstreet.com/news/japanese-yen-holds-losses-around-16280-amid-high-intervention-risks-202612291026"
     }
    ]
   },
   {
    "section": "Equities",
-   "thesis": "US stock futures slipped on Sunday evening after Trump said he would let a bill tightening AI chip exports to China become law without his signature.",
-   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218",
+   "thesis": "US stocks were broadly flat on Tuesday morning as investors weighed higher borrowing costs against a strong session for AI stocks in Asia.",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026",
    "sentences": [
     {
-     "text": "US stock futures slipped on Sunday evening after Trump said he would let a bill tightening AI chip exports to China become law without his signature.",
-     "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218"
+     "text": "US stocks were broadly flat on Tuesday morning as investors weighed higher borrowing costs against a strong session for AI stocks in Asia.",
+     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026"
     },
     {
-     "text": "Nasdaq 100 futures fell 0.4%, with investors concerned the curbs could hurt US chipmakers and provoke Beijing.",
-     "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218"
+     "text": "The S&P 500 had slipped 0.16% on Monday.",
+     "url": "https://www.zerohedge.com/markets/futures-slip-global-bond-rout-sends-10y-yield-510-ahead-years-final-coupon-auction"
     },
     {
-     "text": "The bill is on track to become law on 1 January.",
-     "url": "https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214"
+     "text": "Separately, the MSCI China index is on track to end 2026 down more than 20%, its biggest decline for four years.",
+     "url": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0"
     }
    ]
   },
   {
    "section": "Commodities",
-   "thesis": "Oil fell for a second session on Thursday as resilient shipments through the Strait of Hormuz eased supply concerns.",
-   "url": "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605",
+   "thesis": "Oil rose on Tuesday after two new attacks on tankers around the Strait of Hormuz.",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html",
    "sentences": [
     {
-     "text": "Oil fell for a second session on Thursday as resilient shipments through the Strait of Hormuz eased supply concerns.",
-     "url": "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605"
+     "text": "Oil rose on Tuesday after two new attacks on tankers around the Strait of Hormuz.",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html"
     },
     {
-     "text": "Iran's military said on Saturday that four tankers caught fire after hitting mines near the strait.",
-     "url": "https://www.investing.com/news/economy-news/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz-5104140"
+     "text": "At least nine vessels have been attacked in the region since 24 December.",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html"
     },
     {
-     "text": "Gold is down 15% this year as US rates rose, though analysts' median forecast is about $4,500 an ounce by end-2027.",
-     "url": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d"
+     "text": "US crude reached around $81 before easing to just above $80.",
+     "url": "https://www.zerohedge.com/markets/futures-slip-global-bond-rout-sends-10y-yield-510-ahead-years-final-coupon-auction"
+    },
+    {
+     "text": "Separately, US natural gas plunged 15% on Monday on warm weather.",
+     "url": "https://www.zerohedge.com/markets/futures-slip-global-bond-rout-sends-10y-yield-510-ahead-years-final-coupon-auction"
     }
    ]
   }
