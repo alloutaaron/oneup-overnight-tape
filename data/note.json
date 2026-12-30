@@ -1,87 +1,83 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "sections": [
   {
    "section": "Rates",
-   "thesis": "Government bonds sold off worldwide on Tuesday, with weak demand at two US auctions adding to concerns about sticky inflation and further rate hikes in 2027.",
-   "url": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a",
+   "thesis": "Treasury yields rose on fears that the US attacks on Cuba could become a protracted conflict that fans inflation and government spending.",
+   "url": "https://www.zerohedge.com/markets/high-yields-havana-hacks-housing-hit-big-tech-bitcoin-bullion",
    "sentences": [
     {
-     "text": "Government bonds sold off worldwide on Tuesday, with weak demand at two US auctions adding to concerns about sticky inflation and further rate hikes in 2027.",
-     "url": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a"
+     "text": "Treasury yields rose on fears that the US attacks on Cuba could become a protracted conflict that fans inflation and government spending.",
+     "url": "https://www.zerohedge.com/markets/high-yields-havana-hacks-housing-hit-big-tech-bitcoin-bullion"
     },
     {
-     "text": "The US 10-year yield briefly crossed 5.100%, its highest intraday level since 19 November.",
-     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026/card/treasury-yields-jump-rocking-the-holiday-quiet-VnlbVCTfaN9sc1ggUxCt"
+     "text": "The 10-year yield touched 5.105% before closing 2.8 basis points higher at 5.063%.",
+     "url": "https://www.fxstreet.com/news/gold-slumps-below-3-550-set-for-weakest-year-since-2013-ahead-of-fed-minutes-202612292258"
     },
     {
-     "text": "Demand at Monday's 5-year sale, measured by bids relative to the amount sold, was the lowest since September.",
-     "url": "https://www.zerohedge.com/markets/futures-slip-global-bond-rout-sends-10y-yield-510-ahead-years-final-coupon-auction"
+     "text": "A $44 billion 7-year note auction drew the weakest foreign demand since February 2021.",
+     "url": "https://www.zerohedge.com/markets/terrible-7-year-auction-closes-out-2026-biggest-tail-3-years-lowest-foreign-demand-2021"
     },
     {
-     "text": "Next come a $44 billion 7-year auction later on Tuesday and Fed minutes on Wednesday.",
-     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026/card/treasury-yields-jump-rocking-the-holiday-quiet-VnlbVCTfaN9sc1ggUxCt"
+     "text": "Futures price an 85% probability of a quarter-point Fed hike in January, with December's meeting minutes due Wednesday.",
+     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026/card/investors-are-getting-ready-for-two-rate-hikes-in-first-quarter-0bLetXSVjTE6hxekQSfx"
     }
    ]
   },
   {
    "section": "FX",
-   "thesis": "The dollar index held near its highest since March 2025 on Tuesday, supported by Fed hike bets and geopolitical uncertainty.",
-   "url": "https://www.fxstreet.com/news/us-dollar-index-dxy-hovers-around-10650-near-21-month-top-as-bulls-await-fomc-minutes-202612290802",
+   "thesis": "The dollar index hit its highest since March 2025, supported by elevated Treasury yields, geopolitical tensions and a hawkish Fed outlook.",
+   "url": "https://www.fxstreet.com/news/japanese-yen-holds-steady-as-intervention-risks-counter-us-dollar-strength-202612291806",
    "sentences": [
     {
-     "text": "The dollar index held near its highest since March 2025 on Tuesday, supported by Fed hike bets and geopolitical uncertainty.",
-     "url": "https://www.fxstreet.com/news/us-dollar-index-dxy-hovers-around-10650-near-21-month-top-as-bulls-await-fomc-minutes-202612290802"
+     "text": "The dollar index hit its highest since March 2025, supported by elevated Treasury yields, geopolitical tensions and a hawkish Fed outlook.",
+     "url": "https://www.fxstreet.com/news/japanese-yen-holds-steady-as-intervention-risks-counter-us-dollar-strength-202612291806"
     },
     {
-     "text": "Futures put the chance of a January hike above 80%.",
-     "url": "https://www.fxstreet.com/news/us-dollar-index-dxy-hovers-around-10650-near-21-month-top-as-bulls-await-fomc-minutes-202612290802"
+     "text": "The euro fell to a 2026 low of 1.0621 and sterling to 1.2728.",
+     "url": "https://www.fxstreet.com/news/forex-today-euro-and-pound-hit-fresh-2026-lows-ahead-of-fed-minutes-202612292040"
     },
     {
-     "text": "The yen sat at a five-month low of 162.80 per dollar, a level that has prompted Tokyo to intervene before.",
-     "url": "https://www.fxstreet.com/news/japanese-yen-holds-losses-around-16280-amid-high-intervention-risks-202612291026"
+     "text": "The yen held steady around 162.73 per dollar, near levels that triggered coordinated Japanese and US intervention in late July.",
+     "url": "https://www.fxstreet.com/news/japanese-yen-holds-steady-as-intervention-risks-counter-us-dollar-strength-202612291806"
     }
    ]
   },
   {
    "section": "Equities",
-   "thesis": "US stocks were broadly flat on Tuesday morning as investors weighed higher borrowing costs against a strong session for AI stocks in Asia.",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026",
+   "thesis": "US stocks slipped on tech losses and higher Treasury yields, with chipmakers under pressure ahead of US restrictions on advanced chip sales to China.",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026/card/what-s-moving-markets-today--pmNTTvobjF8ejg2qrHAK",
    "sentences": [
     {
-     "text": "US stocks were broadly flat on Tuesday morning as investors weighed higher borrowing costs against a strong session for AI stocks in Asia.",
-     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026"
+     "text": "US stocks slipped on tech losses and higher Treasury yields, with chipmakers under pressure ahead of US restrictions on advanced chip sales to China.",
+     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026/card/what-s-moving-markets-today--pmNTTvobjF8ejg2qrHAK"
     },
     {
-     "text": "The S&P 500 had slipped 0.16% on Monday.",
-     "url": "https://www.zerohedge.com/markets/futures-slip-global-bond-rout-sends-10y-yield-510-ahead-years-final-coupon-auction"
+     "text": "The S&P 500 fell back below its 200-day average, and Alphabet lost over 1.5%.",
+     "url": "https://www.zerohedge.com/markets/high-yields-havana-hacks-housing-hit-big-tech-bitcoin-bullion"
     },
     {
-     "text": "Separately, the MSCI China index is on track to end 2026 down more than 20%, its biggest decline for four years.",
-     "url": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0"
+     "text": "A hacker stole code from two of Google's advanced Gemini AI models.",
+     "url": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54"
     }
    ]
   },
   {
    "section": "Commodities",
-   "thesis": "Oil rose on Tuesday after two new attacks on tankers around the Strait of Hormuz.",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html",
+   "thesis": "Gold fell to near $3,540, heading for its worst year since 2013, as a stronger dollar and higher Treasury yields made it costlier for overseas buyers.",
+   "url": "https://www.fxstreet.com/news/gold-slumps-below-3-550-set-for-weakest-year-since-2013-ahead-of-fed-minutes-202612292258",
    "sentences": [
     {
-     "text": "Oil rose on Tuesday after two new attacks on tankers around the Strait of Hormuz.",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html"
+     "text": "Gold fell to near $3,540, heading for its worst year since 2013, as a stronger dollar and higher Treasury yields made it costlier for overseas buyers.",
+     "url": "https://www.fxstreet.com/news/gold-slumps-below-3-550-set-for-weakest-year-since-2013-ahead-of-fed-minutes-202612292258"
     },
     {
-     "text": "At least nine vessels have been attacked in the region since 24 December.",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html"
+     "text": "Brent was down 1.12% at $89.14 in afternoon New York trading, and an industry estimate showed US crude inventories jumping 8.5 million barrels.",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html"
     },
     {
-     "text": "US crude reached around $81 before easing to just above $80.",
-     "url": "https://www.zerohedge.com/markets/futures-slip-global-bond-rout-sends-10y-yield-510-ahead-years-final-coupon-auction"
-    },
-    {
-     "text": "Separately, US natural gas plunged 15% on Monday on warm weather.",
-     "url": "https://www.zerohedge.com/markets/futures-slip-global-bond-rout-sends-10y-yield-510-ahead-years-final-coupon-auction"
+     "text": "Attacks on ships in the Gulf and Hormuz reached 43 this month, a 2026 high.",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Hormuz-Tensions-Keep-Brent-Above-90-Into-Year-End.html"
     }
    ]
   }
