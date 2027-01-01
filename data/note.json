@@ -1,83 +1,91 @@
 {
- "date": "2026-12-30",
+ "date": "2027-01-01",
  "sections": [
   {
    "section": "Rates",
-   "thesis": "Treasury yields rose on fears that the US attacks on Cuba could become a protracted conflict that fans inflation and government spending.",
-   "url": "https://www.zerohedge.com/markets/high-yields-havana-hacks-housing-hit-big-tech-bitcoin-bullion",
+   "thesis": "Treasuries sold off on Thursday as news that Donald Trump is considering new strikes on Iran raised inflation fears.",
+   "url": "https://www.wsj.com/finance/commodities-futures/markets-cap-a-tumultuous-year-with-a-new-bout-of-uncertainty-c137be26",
    "sentences": [
     {
-     "text": "Treasury yields rose on fears that the US attacks on Cuba could become a protracted conflict that fans inflation and government spending.",
-     "url": "https://www.zerohedge.com/markets/high-yields-havana-hacks-housing-hit-big-tech-bitcoin-bullion"
+     "text": "Treasuries sold off on Thursday as news that Donald Trump is considering new strikes on Iran raised inflation fears.",
+     "url": "https://www.wsj.com/finance/commodities-futures/markets-cap-a-tumultuous-year-with-a-new-bout-of-uncertainty-c137be26"
     },
     {
-     "text": "The 10-year yield touched 5.105% before closing 2.8 basis points higher at 5.063%.",
-     "url": "https://www.fxstreet.com/news/gold-slumps-below-3-550-set-for-weakest-year-since-2013-ahead-of-fed-minutes-202612292258"
+     "text": "The 10-year yield rose 0.14 percentage points to 5.21%.",
+     "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893"
     },
     {
-     "text": "A $44 billion 7-year note auction drew the weakest foreign demand since February 2021.",
-     "url": "https://www.zerohedge.com/markets/terrible-7-year-auction-closes-out-2026-biggest-tail-3-years-lowest-foreign-demand-2021"
+     "text": "The two-year yield hit its highest since May 2024 as higher crude prices bolstered bets on a Federal Reserve rate rise in January.",
+     "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893"
     },
     {
-     "text": "Futures price an 85% probability of a quarter-point Fed hike in January, with December's meeting minutes due Wednesday.",
-     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026/card/investors-are-getting-ready-for-two-rate-hikes-in-first-quarter-0bLetXSVjTE6hxekQSfx"
+     "text": "Futures put the odds of a quarter-point increase that month at 87%.",
+     "url": "https://www.wsj.com/finance/commodities-futures/markets-cap-a-tumultuous-year-with-a-new-bout-of-uncertainty-c137be26"
     }
    ]
   },
   {
    "section": "FX",
-   "thesis": "The dollar index hit its highest since March 2025, supported by elevated Treasury yields, geopolitical tensions and a hawkish Fed outlook.",
-   "url": "https://www.fxstreet.com/news/japanese-yen-holds-steady-as-intervention-risks-counter-us-dollar-strength-202612291806",
+   "thesis": "The dollar extended its gains to end the year near 22-month highs after Trump warned of potential strikes on Iran.",
+   "url": "https://www.fxstreet.com/news/british-pound-set-for-2026-loss-as-fed-hike-odds-jump-to-88-202612311530",
    "sentences": [
     {
-     "text": "The dollar index hit its highest since March 2025, supported by elevated Treasury yields, geopolitical tensions and a hawkish Fed outlook.",
-     "url": "https://www.fxstreet.com/news/japanese-yen-holds-steady-as-intervention-risks-counter-us-dollar-strength-202612291806"
+     "text": "The dollar extended its gains to end the year near 22-month highs after Trump warned of potential strikes on Iran.",
+     "url": "https://www.fxstreet.com/news/british-pound-set-for-2026-loss-as-fed-hike-odds-jump-to-88-202612311530"
     },
     {
-     "text": "The euro fell to a 2026 low of 1.0621 and sterling to 1.2728.",
-     "url": "https://www.fxstreet.com/news/forex-today-euro-and-pound-hit-fresh-2026-lows-ahead-of-fed-minutes-202612292040"
+     "text": "The euro, around 1.0575 on Thursday, was on track for its biggest annual decline since 2015 as traders favoured the higher-yielding dollar.",
+     "url": "https://www.fxstreet.com/news/euro-heads-for-worst-year-since-2015-amid-hawkish-fed-outlook-202612311352"
     },
     {
-     "text": "The yen held steady around 162.73 per dollar, near levels that triggered coordinated Japanese and US intervention in late July.",
-     "url": "https://www.fxstreet.com/news/japanese-yen-holds-steady-as-intervention-risks-counter-us-dollar-strength-202612291806"
+     "text": "New Zealand's dollar fell for a fourth day as uncertainty boosted demand for the safe-haven greenback.",
+     "url": "https://www.fxstreet.com/news/new-zealand-dollar-flirts-with-18-year-lows-as-iran-fears-fuel-a-flight-to-safety-202612311437"
+    },
+    {
+     "text": "Eurozone inflation figures and US payrolls are due next week.",
+     "url": "https://www.fxstreet.com/news/euro-heads-for-worst-year-since-2015-amid-hawkish-fed-outlook-202612311352"
     }
    ]
   },
   {
    "section": "Equities",
-   "thesis": "US stocks slipped on tech losses and higher Treasury yields, with chipmakers under pressure ahead of US restrictions on advanced chip sales to China.",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026/card/what-s-moving-markets-today--pmNTTvobjF8ejg2qrHAK",
+   "thesis": "US stocks fell on Thursday as the Iran reports weighed.",
+   "url": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459",
    "sentences": [
     {
-     "text": "US stocks slipped on tech losses and higher Treasury yields, with chipmakers under pressure ahead of US restrictions on advanced chip sales to China.",
-     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026/card/what-s-moving-markets-today--pmNTTvobjF8ejg2qrHAK"
+     "text": "US stocks fell on Thursday as the Iran reports weighed.",
+     "url": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459"
     },
     {
-     "text": "The S&P 500 fell back below its 200-day average, and Alphabet lost over 1.5%.",
-     "url": "https://www.zerohedge.com/markets/high-yields-havana-hacks-housing-hit-big-tech-bitcoin-bullion"
+     "text": "The S&P 500 closed down 0.9% and the Nasdaq 100 dropped 1.1%.",
+     "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893"
     },
     {
-     "text": "A hacker stole code from two of Google's advanced Gemini AI models.",
-     "url": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54"
+     "text": "Over 2026 the S&P 500 rose 6.1%, in the worst year for US stocks since 2022, as rising borrowing costs and threats of a slowdown in AI spending halted the tech rally.",
+     "url": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459"
+    },
+    {
+     "text": "US markets are closed Friday.",
+     "url": "https://www.zerohedge.com/markets/futures-slide-oil-and-copper-soar-trump-rings-out-2026-iran-strike-threat-metal-tariffs"
     }
    ]
   },
   {
    "section": "Commodities",
-   "thesis": "Gold fell to near $3,540, heading for its worst year since 2013, as a stronger dollar and higher Treasury yields made it costlier for overseas buyers.",
-   "url": "https://www.fxstreet.com/news/gold-slumps-below-3-550-set-for-weakest-year-since-2013-ahead-of-fed-minutes-202612292258",
+   "thesis": "Brent crude settled 7.2% higher at $90.33 on Thursday after reports that an attack on Iran was under consideration.",
+   "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
    "sentences": [
     {
-     "text": "Gold fell to near $3,540, heading for its worst year since 2013, as a stronger dollar and higher Treasury yields made it costlier for overseas buyers.",
-     "url": "https://www.fxstreet.com/news/gold-slumps-below-3-550-set-for-weakest-year-since-2013-ahead-of-fed-minutes-202612292258"
+     "text": "Brent crude settled 7.2% higher at $90.33 on Thursday after reports that an attack on Iran was under consideration.",
+     "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893"
     },
     {
-     "text": "Brent was down 1.12% at $89.14 in afternoon New York trading, and an industry estimate showed US crude inventories jumping 8.5 million barrels.",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html"
+     "text": "Trump said on New Year's Eve there was \"nothing imminent\" on Iran; the oil market is closed Friday.",
+     "url": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800"
     },
     {
-     "text": "Attacks on ships in the Gulf and Hormuz reached 43 this month, a 2026 high.",
-     "url": "https://oilprice.com/Energy/Crude-Oil/Hormuz-Tensions-Keep-Brent-Above-90-Into-Year-End.html"
+     "text": "Copper futures gained 10% in New York after Trump announced a 15% tariff on processed copper, rising to 30% in 2028.",
+     "url": "https://www.wsj.com/finance/commodities-futures/markets-cap-a-tumultuous-year-with-a-new-bout-of-uncertainty-c137be26"
     }
    ]
   }
